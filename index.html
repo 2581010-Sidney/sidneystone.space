@@ -11,7 +11,7 @@
 <body class="bg-[#0f0f0f] font-['Inter',system-ui,sans-serif] text-[#dadada] antialiased">
   <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0f0f0f]/95 backdrop-blur">
     <div class="mx-auto flex h-[68px] max-w-6xl items-center justify-between px-6 md:h-20">
-      <div>
+      <div class="flex items-center gap-8">
         <a href="#top" class="flex items-center gap-2 text-xl font-bold text-white">
           <img src="images/obsidian.png" alt="Obsidian Logo" class="h-9 w-9"> Obsidian
         </a>
@@ -29,7 +29,7 @@
       </div>
 
       <div class="flex items-center gap-6">
-        <nav aria-label="Comunity and account" class="hidden md:block">
+        <nav aria-label="Community and account" class="hidden md:block">
           <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]">
             <li><a href="#community" class="hover:text-white">Community</a></li>
             <li><a href="https://obsidian.md/account" class="hover:text-white">Account</a></li>
@@ -37,8 +37,8 @@
         </nav>
 
         <!-- hamburger menu for phones -->
-         <button id="menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class=" rounded-md p-2 text-[#b8b8b8] hover:bg-whitemd:hidden">
-          <svg viewbox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+         <button id="menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="rounded-md p-2 text-[#b8b8b8] hover:text-white">
+          <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
             <path d="M3 6h18M3 12h18M3 18h18"/>
           </svg>
          </button>
@@ -47,14 +47,14 @@
     </div>
   </header>
 
-  <!-- full-screen menu for mobile -->
+   <!-- full-screen menu for mobile -->
    <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu" class="fixed inset-0 z-50 hidden overflow-y-auto bg-[#0f0f0f] md:hidden">
     <div class="flex h-[68px] items-center justify-between px-6">
       <a href="#top" class="flex items-center gap-2 text-xl font-bold text-white">
         <img src="images/obsidian.png" alt="Obsidian Logo" class="h-9 w-9"> Obsidian
       </a>
-      <button id="menu-close" type="button" aria-label="Close menu" class="rounded-md p-2 text-[#b8b8b8] hover:bg-white">
-        <svg viewbox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+      <button id="menu-close" type="button" aria-label="Close menu" class="rounded-md p-2 text-[#b8b8b8] hover:text-white">
+        <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
           <path d="M5 5l14 14M19 5 5 19"/>
         </svg>
       </button>
@@ -64,10 +64,10 @@
       <ul class="grid grid-cols-2 gap-x-6 gap-y-3 text-xl font-semibold text-white" >
         <li><a href="#download" class="block hover:text-violet-400">Download</a></li>
         <li><a href="https://obsidian.md/account" class="block hover:text-violet-400">Account</a></li>
-        <li><a href="sync" class="block hover:text-violet-400">Sync</a></li>
-        <li><a href="publish" class="block hover:text-violet-400">Publish</a></li>
-        <li><a href="pricing" class="block hover:text-violet-400">Pricing</a></li>
-        <li><a href="community" class="block hover:text-violet-400">Community</a></li>
+        <li><a href="#sync" class="block hover:text-violet-400">Sync</a></li>
+        <li><a href="#publish" class="block hover:text-violet-400">Publish</a></li>
+        <li><a href="#pricing" class="block hover:text-violet-400">Pricing</a></li>
+        <li><a href="#community" class="block hover:text-violet-400">Community</a></li>
       </ul>
     </div>
    </div>
@@ -100,7 +100,7 @@
     </section>
   </main>
 
-  <footer class="">
+  <footer class="border-t border-white/10 px-6 py-10 text-sm text-[#a0a0a0]">
     © 2026 Obsidian
   </footer>
 
