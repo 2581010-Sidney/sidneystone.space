@@ -4,11 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
   <title>Sidney Stone</title>
 </head>
 
 <body class="bg-[#0f0f0f] font-['Inter',system-ui,sans-serif] text-[#dadada] antialiased">
+
   <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0f0f0f]/95 backdrop-blur">
     <div class="mx-auto flex h-[68px] max-w-6xl items-center justify-between px-6 md:h-20">
       <div class="flex items-center gap-8">
@@ -16,7 +17,7 @@
           <img src="images/obsidian.png" alt="Obsidian Logo" class="h-9 w-9"> Obsidian
         </a>
 
-        <!-- desktop links that is hidden on phones, shown from md up -->
+        <!-- desktop links that is hidden on phones, shown from md up -->F
         <nav aria-label="Main navigation" class="hidden md:block">
           <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]">
             <li><a href="#download" class="hover:text-white">Download</a></li>
@@ -37,7 +38,7 @@
         </nav>
 
         <!-- hamburger menu for phones -->
-         <button id="menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="rounded-md p-2 text-[#b8b8b8] hover:text-white">
+         <button id="menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="rounded-md p-2 text-[#b8b8b8] hover:text-white md:hidden">
           <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
             <path d="M3 6h18M3 12h18M3 18h18"/>
           </svg>
@@ -84,6 +85,38 @@
         <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a href="#download" class="rounded-lg bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500">Get Obsidian for Windows</a>
           <a href="#download" class="rounded-lg border border-white/20 bg-white/5 px-6 py-3 font-semibold text-white hover:bg-white/10">More platforms</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="scroll-mt-20 px-6 py-20 md:py-28" aria-labelledby="principles-title">
+      <h2 id="principles-title" class="sr-only">Why Obsidian.</h2>
+      
+      <div class="mx-auto grid max-w-5xl items-center gap-14 md:grid-cols-2 md:gap-10">
+        <!-- left: three statements -->
+        <div class="divide-y divide-white/10">
+          <div class="pb-6">
+            <h3 class="text-xl font-semibold text-white">Your thoughts are yours.</h3>
+            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">Obsidian stores noters privately on your device, so you can access them quickly, even offline. No one else can read them, not even us.</p>
+          </div>
+          <div class="py-6">
+            <h3 class="text-xl font-semibold text-white">Your mind is unique.</h3>
+            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">With <a href="#spark" class="underline underline-offset-4 hover:text-white">thousands of plugins</a> and themes, you can shape Obsidian to fit your unique way of thinking.</p>
+          </div>
+          <div class="pt-6">
+            <h3 class="text-xl font-semibold text-white">Your knowledge should last.</h3>
+            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">Obsidian uses open file formats, so you're never locked in. You own your data for the long term.</p>
+          </div>
+        </div>
+
+        <!-- right: logo tile, wormark, download link-->
+        <div class="flex flex-col items-center text-center">
+          <div class="flex size-52 items-center justify-center rounded-[2.75rem] bg-[#1e1e1e] sm:size-64">
+            <img src="images/obsidian-logo-without-black.png" alt="Obsidian Icon." class="size-full object-contain">
+          </div>
+          <p class="mt-10 font-['Syne'] text-4xl font-extrabold tracking-tight text-white sm:text-5xl">Obsidian</p>
+          <p class="mt-12 text-xl font-semibold text-white">Free without limits.</p>
+          <a href="https://play.google.com/store/apps/details?id=md.obsidian" class="text-xl font-medium text-violet-400 hover:text-violet-300">Download now</a>
         </div>
       </div>
     </section>
