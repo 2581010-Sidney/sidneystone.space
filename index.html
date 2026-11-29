@@ -9,7 +9,7 @@
 </head>
 
 <body class="bg-[#0f0f0f] font-['Inter',system-ui,sans-serif] text-[#dadada] antialiased">
-
+  <!-- top navigation -->
   <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0f0f0f]/95 backdrop-blur">
     <div class="mx-auto flex h-[68px] max-w-6xl items-center justify-between px-6 md:h-20">
       <div class="flex items-center gap-8">
@@ -17,7 +17,7 @@
           <img src="images/obsidian.png" alt="Obsidian Logo" class="h-9 w-9"> Obsidian
         </a>
 
-        <!-- desktop links that is hidden on phones, shown from md up -->F
+        <!-- desktop links that is hidden on phones, shown from md up -->
         <nav aria-label="Main navigation" class="hidden md:block">
           <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]">
             <li><a href="#download" class="hover:text-white">Download</a></li>
@@ -73,7 +73,9 @@
     </div>
    </div>
 
+  <!-- main content -->
   <main>
+    <!-- top section -->
     <section id="top" class="relative overflow-hidden px-6 pb-20 pt-20 text-center md:pt-28">
       <!-- purple glow -->
       <div class="pointer-events-none absolute inset-x-0 top-0 h-[520px] bg-[radial-gradient(ellipse_at_top,#5b2bd6_0%,#2a1666_40%,transparent_70%)] opacity-60"></div>
@@ -89,6 +91,7 @@
       </div>
     </section>
 
+    <!-- pricing section -->
     <section id="pricing" class="scroll-mt-20 px-6 py-20 md:py-28" aria-labelledby="principles-title">
       <h2 id="principles-title" class="sr-only">Why Obsidian.</h2>
       
@@ -97,7 +100,7 @@
         <div class="divide-y divide-white/10">
           <div class="pb-6">
             <h3 class="text-xl font-semibold text-white">Your thoughts are yours.</h3>
-            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">Obsidian stores noters privately on your device, so you can access them quickly, even offline. No one else can read them, not even us.</p>
+            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">Obsidian stores notes privately on your device, so you can access them quickly, even offline. No one else can read them, not even us.</p>
           </div>
           <div class="py-6">
             <h3 class="text-xl font-semibold text-white">Your mind is unique.</h3>
@@ -109,7 +112,7 @@
           </div>
         </div>
 
-        <!-- right: logo tile, wormark, download link-->
+        <!-- right: logo tile, wordmark, download link-->
         <div class="flex flex-col items-center text-center">
           <div class="flex size-52 items-center justify-center rounded-[2.75rem] bg-[#1e1e1e] sm:size-64">
             <img src="images/obsidian-logo-without-black.png" alt="Obsidian Icon." class="size-full object-contain">
@@ -121,6 +124,116 @@
       </div>
     </section>
 
+    <!-- spark section-->
+    <section id="spark" class="scroll-mt-20 px-6 py-24" aria-labelledby="spark-title">
+      <div class="mx-auto max-w-6xl">
+        <h2 id="spark-title" class="text-5xl font-semibold tracking-tight text-[#f0f0f0] md:text-6xl">Spark ideas.</h2>
+        <p class="mt-4 max-w-2xl text-lg text-[#b5b5b5]">From personal notes to journaling, knowledge bases, and project management, Obsidian gives you the tools to come up with ideas and organize them.</p>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+
+        <!-- CARD 1 -->
+        <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
+          <div class="p-7 pb-0">
+            <h3 class="text-2xl font-semibold text-white">Links</h3>
+            <p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Create connections between your notes. Link anything and everything — ideas, people, places, books, and beyond. Invent your own personal Wikipedia.</p>
+          </div>
+           <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10" role="img" aria-label="Editor mockup: typing [[I thin opens a box suggesting I think therefore I am, Just think about it, Thinking Fast and Slow, and The Thing">
+            <div class="w-[34rem] px-10 pt-12 text-[15px] leading-6 text-white" aria-hidden="true">
+              <p>In <span class="text-violet-400 underline underline-offset-2">Meditations on First Philosophy</span> the philosopher <span class="text-violet-400 underline underline-offset-2">René Descartes</span> describes a series of doubts about the nature of reality, arriving at the famous phrase:</p>
+              <ul class="mt-2 list-disc pl-5 marker:text-[#777]">
+                <li class="relative"><span class="text-violet-300">[[I thin]]</span>
+                   <!-- sugesstion box-->
+                  <ul class="absolute left-0 top-8 z-10 w-60 space-y-0.5 rounded-lg border border-white/10 bg-[#222] p-1.5 text-sm text-[#d6d6d6] shadow-xl">
+                    <li class="rounded-md px-2.5 py-1.5 hover:bg-white/10">I <b class="text-white">thin</b>k therefore I am</li>
+                    <li class="rounded-md px-2.5 py-1.5 hover:bg-white/10">Just <b class="text-white">thin</b>k about it</li>
+                    <li class="rounded-md px-2.5 py-1.5 hover:bg-white/10"><b class="text-white">Thin</b>king, Fast and Slow<span class="block text-xs text-[#8a8a8a]">Books/</span></li>
+                    <li class="rounded-md px-2.5 py-1.5 hover:bg-white/10">The <b class="text-white">Thin</b>g<span class="block text-xs text-[#8a8a8a]">Movies/</span></li>
+                  </ul>
+                </li>
+              </ul>
+              <p class="mt-4">He argues that doubting requires thinking, and therefore, the act of thinking confirms his existence.</p>
+            </div>
+           </div>
+         </article>
+
+         <!-- CARD 2 -->
+        <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
+          <div class="p-7 pb-0">
+            <h3 class="text-2xl font-semibold text-white">Graph</h3>
+            <p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Visualize the relationships between your notes. Find hidden patterns in your thinking through a visually engaging and interactive graph.</p>
+          </div>
+          <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10">
+          <img src="images/graph.png" alt="Graph view of connected notes with Books, René Descartes and Philosophy highlighted" class="h-full w-full object-cover object-left-top">
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
+          <div class="p-7 pb-0">
+            <h3 class="text-2xl font-semibold text-white">Canvas</h3>
+            <p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">An infinite space to research, brainstorm, diagram, and lay out your ideas. Canvas is a limitless playground for your mind. <a href="https://obsidian.md/canvas" class="font-semibold text-violet-400 hover:text-violet-300">Learn more</a>.</p>
+          </div>
+          <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10">
+          <img src="images/canvas.png" alt="Obsidian Canvas board with a group of notes comparing two schools of philosophy and portraits of philosophers" class="h-full w-full object-cover object-left-top">
+          </div>
+        </article>
+
+      <!-- CARD 4 -->
+      <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
+          <div class="p-7 pb-0">
+            <h3 class="text-2xl font-semibold text-white">Plugins</h3>
+            <p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Build your ideal thinking space. With thousands of plugins and our open API, it’s easy to tailor Obsidian to fit your personal workflow. <a href="https://community.obsidian.md" class="font-semibold text-violet-400 hover:text-violet-300">Learn more</a>.</p>
+          </div>
+           <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10">
+          <div class="w-[30rem] px-10 pt-10">
+            <p class="pb-4 text-xl font-semibold text-white">Community plugins</p>
+            <ul>
+              <li class="flex items-center justify-between gap-4 border-t border-white/10 py-4">
+                <div>
+                  <p class="text-base text-white">Calendar <span class="text-sm text-[#999]">by Liam Cain</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Calendar view of your daily notes.</p>
+                </div>
+                <label class="relative inline-flex shrink-0 cursor-pointer">
+                  <input type="checkbox" checked class="peer sr-only" aria-label="Calendar plugin">
+                  <span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span>
+                </label>
+              </li>
+              <li class="flex items-center justify-between gap-4 border-t border-white/10 py-4">
+                <div>
+                  <p class="text-base text-white">Kanban <span class="text-sm text-[#999]">by Matthew Meyers</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Markdown-backed kanban boards.</p>
+                </div>
+                <label class="relative inline-flex shrink-0 cursor-pointer">
+                  <input type="checkbox" checked class="peer sr-only" aria-label="Kanban plugin">
+                  <span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span>
+                </label>
+              </li>
+              <li class="flex items-center justify-between gap-4 border-t border-white/10 py-4">
+                <div>
+                  <p class="text-base text-white">Dataview <span class="text-sm text-[#999]">by Michael Brenan</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Advanced queries for the data-obsessed.</p>
+                </div>
+                <label class="relative inline-flex shrink-0 cursor-pointer">
+                  <input type="checkbox" class="peer sr-only" aria-label="Dataview plugin">
+                  <span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span>
+                </label>
+              </li>
+              <li class="flex items-center justify-between gap-4 border-t border-white/10 py-4">
+                <div>
+                  <p class="text-base text-white">Outliner <span class="text-sm text-[#999]">by Viacheslav Slinko</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Work with your lists.</p>
+                </div>
+                <label class="relative inline-flex shrink-0 cursor-pointer">
+                  <input type="checkbox" class="peer sr-only" aria-label="Outliner plugin">
+                  <span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span>
+                </label>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+      
+  </section>
+
 
     <section id="sync" class="px-6 py-32 text-center">
       <h2 class="text-4xl font-semibold text-white">Sync securely.</h2>
@@ -130,7 +243,7 @@
     </section>
     <section id="community" class="px-6 py-32 text-center">
       <h2 class="text-4xl font-semibold text-white">Community.</h2>
-    </section>
+    </section> 
   </main>
 
   <footer class="border-t border-white/10 px-6 py-10 text-sm text-[#a0a0a0]">
