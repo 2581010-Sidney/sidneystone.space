@@ -1,3 +1,6 @@
+Name      : Sidney Stone Waroka
+Student ID: 2581010
+
 GitHub repository URL: https://github.com/2581010-Sidney/sidneystone.space
 live Vercel URL: https://sidneystone.space
 approved original homepage URL: https://obsidian.md/
