@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/obsidian.png">
+  <title>Contact us | Sidney Stone</title>
+</head>
+<body class="bg-[#0f0f0f] font-['Inter',system-ui,sans-serif] text-[#dadada] antialiased [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-2 [&_a:focus-visible]:outline-violet-400 [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-violet-400">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-black">Skip to content</a>
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0f0f0f]/95 backdrop-blur">
+    <div class="mx-auto flex h-[68px] max-w-6xl items-center justify-between px-6 lg:h-20">
+      <div class="flex items-center gap-8">
+        <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white">
+          <img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian
+        </a>
+        <nav aria-label="Main navigation" class="hidden lg:block">
+          <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]"><li><a href="index.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Home</a></li><li><a href="biodata.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Biodata</a></li><li><a href="contact_us.html" aria-current="page" class="rounded px-1 py-1 transition-colors duration-200 text-white">Contact</a></li><li><a href="posts.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Posts</a></li><li><a href="freepage.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Free page</a></li></ul>
+        </nav>
+      </div>
+      <div class="flex items-center gap-6">
+        <nav aria-label="Campus links" class="hidden lg:block">
+          <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]">
+            <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-white">FTI UNAI <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-white">UNAI Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+        </nav>
+        <button id="menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="rounded-md p-2 text-[#b8b8b8] transition-colors hover:text-white lg:hidden">
+          <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu" class="fixed inset-0 z-50 hidden overflow-y-auto bg-[#0f0f0f] lg:hidden">
+    <div class="flex h-[68px] items-center justify-between px-6">
+      <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white"><img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian</a>
+      <button id="menu-close" type="button" aria-label="Close menu" class="rounded-md p-2 text-[#b8b8b8] transition-colors hover:text-white">
+        <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <div class="px-8 pb-10 pt-6">
+      <ul class="grid grid-cols-2 gap-x-6 gap-y-4 text-xl font-semibold text-white"><li><a href="index.html" class="block transition-colors duration-200 hover:text-violet-400">Home</a></li><li><a href="biodata.html" class="block transition-colors duration-200 hover:text-violet-400">Biodata</a></li><li><a href="contact_us.html" aria-current="page" class="block transition-colors duration-200 text-violet-400">Contact</a></li><li><a href="posts.html" class="block transition-colors duration-200 hover:text-violet-400">Posts</a></li><li><a href="freepage.html" class="block transition-colors duration-200 hover:text-violet-400">Free page</a></li></ul>
+      <hr class="my-6 border-white/10">
+      <p class="text-sm text-[#a8a8a8]">Campus</p>
+      <ul class="mt-4 grid grid-cols-2 gap-x-6 gap-y-3 text-base font-medium text-white">
+        <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="block hover:text-violet-400">FTI UNAI <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="block hover:text-violet-400">UNAI Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+      </ul>
+    </div>
+  </div>
+      <main id="main">
+    <section class="relative overflow-hidden px-6 pb-10 pt-14 md:pt-20">
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-[360px] bg-[radial-gradient(ellipse_at_top,#5b2bd6_0%,#2a1666_40%,transparent_70%)] opacity-40"></div>
+      <div class="relative mx-auto max-w-5xl">
+        <p class="text-sm font-semibold uppercase tracking-widest text-violet-400">Contact us</p>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">Student registration</h1>
+        <p class="mt-4 max-w-2xl text-lg leading-8 text-[#b8b8b8]">This is a demonstration form, please use fictional sample data. Nothing you type is sent or saved.</p>
+      </div>
+    </section>
+
+    <section class="px-6 pb-20" aria-labelledby="form-title">
+      <div class="mx-auto max-w-2xl rounded-2xl border border-white/10 bg-[#1d1d1d] p-6 sm:p-8">
+        <h2 id="form-title" class="text-2xl font-semibold text-white">Registration form</h2>
+
+        <div id="form-summary" class="mt-5 hidden rounded-lg border border-red-400/50 bg-red-500/10 px-4 py-3 text-sm text-red-300" role="alert" tabindex="-1"></div>
+        <div id="form-success" class="mt-5 hidden rounded-lg border border-emerald-400/50 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300" role="status">Validation successful—this is a demonstration form. Nothing was sent or saved, and the fields have been cleared.</div>
+
+        <form id="registration-form" novalidate class="mt-6 space-y-5">
+          <div>
+            <label for="fullname" class="mb-1.5 block text-sm font-medium text-[#d0d0d0]">Full name</label>
+            <input id="fullname" name="fullname" type="text" placeholder="e.g. Budi Santoso" autocomplete="name" aria-describedby="fullname-error" class="w-full rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white placeholder:text-[#777] transition duration-200 ease-out hover:border-white/30 focus:border-violet-400 focus:bg-[#1c1c1c] focus:outline-none focus:ring-2 focus:ring-violet-400/40 aria-[invalid=true]:border-red-400" >
+            <p id="fullname-error" class="mt-1.5 hidden text-sm text-red-400" role="alert"></p>
+          </div>
+          <div>
+            <label for="nim" class="mb-1.5 block text-sm font-medium text-[#d0d0d0]">Student ID (NIM)</label>
+            <input id="nim" name="nim" type="text" placeholder="e.g. 2049012" autocomplete="off" aria-describedby="nim-error" class="w-full rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white placeholder:text-[#777] transition duration-200 ease-out hover:border-white/30 focus:border-violet-400 focus:bg-[#1c1c1c] focus:outline-none focus:ring-2 focus:ring-violet-400/40 aria-[invalid=true]:border-red-400" >
+            <p id="nim-error" class="mt-1.5 hidden text-sm text-red-400" role="alert"></p>
+          </div>
+          <div>
+            <label for="email" class="mb-1.5 block text-sm font-medium text-[#d0d0d0]">Email address</label>
+            <input id="email" name="email" type="email" placeholder="name@unai.edu" autocomplete="email" aria-describedby="email-error" class="w-full rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white placeholder:text-[#777] transition duration-200 ease-out hover:border-white/30 focus:border-violet-400 focus:bg-[#1c1c1c] focus:outline-none focus:ring-2 focus:ring-violet-400/40 aria-[invalid=true]:border-red-400" >
+            <p id="email-error" class="mt-1.5 hidden text-sm text-red-400" role="alert"></p>
+          </div>
+          <div>
+            <label for="faculty" class="mb-1.5 block text-sm font-medium text-[#d0d0d0]">Faculty / Major</label>
+            <select id="faculty" name="faculty" aria-describedby="faculty-error" class="w-full rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white placeholder:text-[#777] transition duration-200 ease-out hover:border-white/30 focus:border-violet-400 focus:bg-[#1c1c1c] focus:outline-none focus:ring-2 focus:ring-violet-400/40 aria-[invalid=true]:border-red-400">
+              <option value="">Choose your faculty or major</option><option value="FTI - Informatics Engineering">FTI - Informatics Engineering</option><option value="FTI - Information Systems">FTI - Information Systems</option><option value="Faculty of Mathematics and Natural Sciences">Faculty of Mathematics and Natural Sciences</option><option value="Faculty of Nursing">Faculty of Nursing</option><option value="Faculty of Economics and Business">Faculty of Economics and Business</option><option value="Faculty of Education">Faculty of Education</option><option value="Faculty of Philosophy">Faculty of Philosophy</option>
+            </select>
+            <p id="faculty-error" class="mt-1.5 hidden text-sm text-red-400" role="alert"></p>
+          </div>
+          <div>
+            <label for="dob" class="mb-1.5 block text-sm font-medium text-[#d0d0d0]">Date of birth</label>
+            <input id="dob" name="dob" type="date" aria-describedby="dob-error" class="w-full rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white placeholder:text-[#777] transition duration-200 ease-out hover:border-white/30 focus:border-violet-400 focus:bg-[#1c1c1c] focus:outline-none focus:ring-2 focus:ring-violet-400/40 aria-[invalid=true]:border-red-400 [color-scheme:dark]">
+            <p id="dob-error" class="mt-1.5 hidden text-sm text-red-400" role="alert"></p>
+          </div>
+          <fieldset aria-describedby="gender-error">
+            <legend class="mb-1.5 block text-sm font-medium text-[#d0d0d0]">Gender</legend>
+            <div class="grid grid-cols-2 gap-3"><label class="flex cursor-pointer items-center gap-3 rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white transition duration-200 hover:border-violet-400/60 has-[:checked]:border-violet-400 has-[:checked]:bg-violet-500/10"><input type="radio" name="gender" value="Male" class="h-4 w-4 accent-violet-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-400"> Male</label><label class="flex cursor-pointer items-center gap-3 rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white transition duration-200 hover:border-violet-400/60 has-[:checked]:border-violet-400 has-[:checked]:bg-violet-500/10"><input type="radio" name="gender" value="Female" class="h-4 w-4 accent-violet-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-400"> Female</label></div>
+            <p id="gender-error" class="mt-1.5 hidden text-sm text-red-400" role="alert"></p>
+          </fieldset>
+          <div>
+            <label for="address" class="mb-1.5 block text-sm font-medium text-[#d0d0d0]">Address</label>
+            <textarea id="address" name="address" rows="3" placeholder="Street, city, province" autocomplete="street-address" aria-describedby="address-error" class="w-full rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white placeholder:text-[#777] transition duration-200 ease-out hover:border-white/30 focus:border-violet-400 focus:bg-[#1c1c1c] focus:outline-none focus:ring-2 focus:ring-violet-400/40 aria-[invalid=true]:border-red-400"></textarea>
+            <p id="address-error" class="mt-1.5 hidden text-sm text-red-400" role="alert"></p>
+          </div>
+          <div>
+            <label for="phone" class="mb-1.5 block text-sm font-medium text-[#d0d0d0]">Phone number</label>
+            <input id="phone" name="phone" type="text" placeholder="e.g. 081234567890" autocomplete="tel" aria-describedby="phone-error" class="w-full rounded-lg border border-white/15 bg-[#161616] px-4 py-3 text-base text-white placeholder:text-[#777] transition duration-200 ease-out hover:border-white/30 focus:border-violet-400 focus:bg-[#1c1c1c] focus:outline-none focus:ring-2 focus:ring-violet-400/40 aria-[invalid=true]:border-red-400" inputmode="numeric">
+            <p id="phone-error" class="mt-1.5 hidden text-sm text-red-400" role="alert"></p>
+          </div>
+          <div class="flex flex-col gap-3 pt-2 sm:flex-row">
+            <button type="submit" class="rounded-lg bg-violet-600 px-6 py-3 font-semibold text-white transition duration-200 ease-out hover:bg-violet-500 active:scale-[0.98]">Submit</button>
+            <button type="reset" id="reset-button" class="rounded-lg border border-white/20 bg-white/5 px-6 py-3 font-semibold text-white transition duration-200 ease-out hover:bg-white/10 active:scale-[0.98]">Clear</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-[#0f0f0f] px-6 py-12">
+    <div class="mx-auto flex max-w-6xl flex-col gap-10 lg:flex-row lg:justify-between">
+      <div class="max-w-sm">
+        <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white"><img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian</a>
+        <p class="mt-4 text-sm leading-6 text-[#a0a0a0]">A Web Programming final project by Sidney Stone Waroka (NIM 2581010), recreating the homepage of obsidian.md with Tailwind CSS.</p>
+        <p class="mt-5 text-sm text-[#8a8a8a]">© 2026 Sidney Stone Waroka. Obsidian name and logo belong to their owners.</p>
+      </div>
+      <div class="grid grid-cols-2 gap-x-12 gap-y-10 sm:grid-cols-3">
+        <nav aria-label="Pages"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Pages</h2><ul class="mt-3 space-y-2"><li><a href="index.html"  class="text-[15px] font-semibold text-white hover:underline">Home</a></li><li><a href="biodata.html"  class="text-[15px] font-semibold text-white hover:underline">Biodata</a></li><li><a href="contact_us.html"  class="text-[15px] font-semibold text-white hover:underline">Contact us</a></li><li><a href="posts.html"  class="text-[15px] font-semibold text-white hover:underline">Posts</a></li><li><a href="freepage.html"  class="text-[15px] font-semibold text-white hover:underline">Free page</a></li></ul></nav>
+        <nav aria-label="Campus"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Campus</h2><ul class="mt-3 space-y-2"><li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">FTI UNAI<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">UNAI Website<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+        <nav aria-label="Obsidian"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Obsidian</h2><ul class="mt-3 space-y-2"><li><a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">obsidian.md<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://obsidian.md/download" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">Download<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://obsidian.md/help/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">Help<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://forum.obsidian.md" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">Forum<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menu = document.getElementById('mobile-menu');
+    const openButton = document.getElementById('menu-open');
+    const closeButton = document.getElementById('menu-close');
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      openButton.setAttribute('aria-expanded', String(open));
+      document.body.classList.toggle('overflow-hidden', open);
+      (open ? closeButton : openButton).focus();
+    }
+    openButton.addEventListener('click', () => setMenu(true));
+    closeButton.addEventListener('click', () => setMenu(false));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.classList.contains('hidden')) setMenu(false); });
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', e => { if (e.matches && !menu.classList.contains('hidden')) setMenu(false); });
+
+    // Contact form validation (front-end demonstration only: nothing is sent)
+    const form = document.getElementById('registration-form');
+    const summary = document.getElementById('form-summary');
+    const success = document.getElementById('form-success');
+    const fieldIds = ['fullname', 'nim', 'email', 'faculty', 'dob', 'gender', 'address', 'phone'];
+
+    function setError(id, msg) {
+      const p = document.getElementById(id + '-error');
+      p.textContent = msg;
+      p.classList.remove('hidden');
+      const el = document.getElementById(id);
+      if (el) el.setAttribute('aria-invalid', 'true');
+    }
+    function clearError(id) {
+      const p = document.getElementById(id + '-error');
+      p.textContent = '';
+      p.classList.add('hidden');
+      const el = document.getElementById(id);
+      if (el) el.removeAttribute('aria-invalid');
+    }
+    function validate() {
+      const errors = [];
+      const v = id => form.elements[id].value.trim();
+      if (!v('fullname')) errors.push(['fullname', 'Please enter your full name.']);
+      if (!v('nim')) errors.push(['nim', 'Please enter your Student ID (NIM).']);
+      if (!v('email')) errors.push(['email', 'Please enter your email address.']);
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('email'))) errors.push(['email', 'Please enter a valid email address, for example name@example.com.']);
+      if (!v('faculty')) errors.push(['faculty', 'Please choose your faculty or major.']);
+      if (!v('dob')) errors.push(['dob', 'Please choose your date of birth.']);
+      if (!form.elements['gender'].value) errors.push(['gender', 'Please choose Male or Female.']);
+      if (!v('address')) errors.push(['address', 'Please enter your address.']);
+      const phone = v('phone');
+      if (!phone) errors.push(['phone', 'Please enter your phone number.']);
+      else if (/\D/.test(phone)) errors.push(['phone', 'The phone number must contain digits only (no spaces, + or -).']);
+      else if (phone.length < 10) errors.push(['phone', 'The phone number must have at least 10 digits.']);
+      else if (phone.length > 15) errors.push(['phone', 'The phone number can have at most 15 digits.']);
+      return errors;
+    }
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      fieldIds.forEach(clearError);
+      success.classList.add('hidden');
+      const errors = validate();
+      if (errors.length) {
+        errors.forEach(([id, msg]) => setError(id, msg));
+        summary.textContent = errors.length === 1 ? 'Please fix 1 problem below.' : 'Please fix ' + errors.length + ' problems below.';
+        summary.classList.remove('hidden');
+        const first = errors[0][0];
+        (first === 'gender' ? form.querySelector('input[name="gender"]') : document.getElementById(first)).focus();
+        return;
+      }
+      summary.classList.add('hidden');
+      form.reset();
+      success.classList.remove('hidden');
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+    form.addEventListener('input', e => { clearError(e.target.name || e.target.id); success.classList.add('hidden'); });
+    form.addEventListener('change', e => { clearError(e.target.name || e.target.id); });
+    form.addEventListener('reset', () => { fieldIds.forEach(clearError); summary.classList.add('hidden'); success.classList.add('hidden'); });
+  </script>
+</body>
+</html>

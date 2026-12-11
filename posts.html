@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/obsidian.png">
+  <title>Posts | Sidney Stone</title>
+</head>
+<body class="bg-[#0f0f0f] font-['Inter',system-ui,sans-serif] text-[#dadada] antialiased [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-2 [&_a:focus-visible]:outline-violet-400 [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-violet-400">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-black">Skip to content</a>
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0f0f0f]/95 backdrop-blur">
+    <div class="mx-auto flex h-[68px] max-w-6xl items-center justify-between px-6 lg:h-20">
+      <div class="flex items-center gap-8">
+        <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white">
+          <img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian
+        </a>
+        <nav aria-label="Main navigation" class="hidden lg:block">
+          <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]"><li><a href="index.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Home</a></li><li><a href="biodata.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Biodata</a></li><li><a href="contact_us.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Contact</a></li><li><a href="posts.html" aria-current="page" class="rounded px-1 py-1 transition-colors duration-200 text-white">Posts</a></li><li><a href="freepage.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Free page</a></li></ul>
+        </nav>
+      </div>
+      <div class="flex items-center gap-6">
+        <nav aria-label="Campus links" class="hidden lg:block">
+          <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]">
+            <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-white">FTI UNAI <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-white">UNAI Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+        </nav>
+        <button id="menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="rounded-md p-2 text-[#b8b8b8] transition-colors hover:text-white lg:hidden">
+          <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu" class="fixed inset-0 z-50 hidden overflow-y-auto bg-[#0f0f0f] lg:hidden">
+    <div class="flex h-[68px] items-center justify-between px-6">
+      <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white"><img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian</a>
+      <button id="menu-close" type="button" aria-label="Close menu" class="rounded-md p-2 text-[#b8b8b8] transition-colors hover:text-white">
+        <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <div class="px-8 pb-10 pt-6">
+      <ul class="grid grid-cols-2 gap-x-6 gap-y-4 text-xl font-semibold text-white"><li><a href="index.html" class="block transition-colors duration-200 hover:text-violet-400">Home</a></li><li><a href="biodata.html" class="block transition-colors duration-200 hover:text-violet-400">Biodata</a></li><li><a href="contact_us.html" class="block transition-colors duration-200 hover:text-violet-400">Contact</a></li><li><a href="posts.html" aria-current="page" class="block transition-colors duration-200 text-violet-400">Posts</a></li><li><a href="freepage.html" class="block transition-colors duration-200 hover:text-violet-400">Free page</a></li></ul>
+      <hr class="my-6 border-white/10">
+      <p class="text-sm text-[#a8a8a8]">Campus</p>
+      <ul class="mt-4 grid grid-cols-2 gap-x-6 gap-y-3 text-base font-medium text-white">
+        <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="block hover:text-violet-400">FTI UNAI <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="block hover:text-violet-400">UNAI Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+      </ul>
+    </div>
+  </div>
+      <main id="main">
+    <section class="relative overflow-hidden px-6 pb-10 pt-14 md:pt-20">
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-[360px] bg-[radial-gradient(ellipse_at_top,#5b2bd6_0%,#2a1666_40%,transparent_70%)] opacity-40"></div>
+      <div class="relative mx-auto max-w-5xl">
+        <p class="text-sm font-semibold uppercase tracking-widest text-violet-400">Fetch API</p>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">Posts</h1>
+        <p class="mt-4 max-w-2xl text-lg leading-8 text-[#b8b8b8]">One post loaded live from JSONPlaceholder. My NIM (2581010) ends in 10, so this page fetches post number 10.</p>
+      </div>
+    </section>
+
+    <section class="px-6 pb-20" aria-labelledby="post-title-heading">
+      <h2 id="post-title-heading" class="sr-only">Fetched post</h2>
+      <div class="mx-auto max-w-3xl">
+        <div id="post-area" aria-live="polite">
+          <div id="post-loading" class="flex items-center gap-3 rounded-2xl border border-white/10 bg-[#1d1d1d] p-6 text-lg text-[#c4c4c4]">
+            <svg class="h-6 w-6 animate-spin text-violet-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity="0.25" stroke-width="3"/><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+            Loading post…
+          </div>
+          <div id="post-error" class="hidden rounded-2xl border border-red-400/50 bg-red-500/10 p-6 text-red-300" role="alert">
+            <p class="text-lg font-semibold">Sorry, the post could not be loaded.</p>
+            <p id="post-error-message" class="mt-2 text-base"></p>
+          </div>
+          <article id="post-card" class="hidden rounded-2xl border border-white/10 bg-[#1d1d1d] p-6 transition duration-300 hover:border-violet-400/50 sm:p-8">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rounded-full bg-violet-600 px-3 py-1 text-sm font-semibold text-white">Post ID: <span id="post-id"></span></span>
+              <span class="text-sm text-[#a0a0a0]">User ID: <span id="post-user"></span></span>
+            </div>
+            <h3 id="post-title" class="mt-5 text-2xl font-bold capitalize leading-snug text-white sm:text-3xl"></h3>
+            <p id="post-body" class="mt-4 whitespace-pre-line text-lg leading-8 text-[#c4c4c4]"></p>
+          </article>
+        </div>
+        <button id="reload-button" type="button" class="mt-6 w-full rounded-lg border border-white/20 bg-white/5 px-6 py-3 font-semibold text-white transition duration-200 ease-out hover:bg-white/10 active:scale-[0.98] sm:w-auto">Load again</button>
+        <p class="mt-6 text-sm text-[#8a8a8a]">Source: <span class="break-all">https://jsonplaceholder.typicode.com/posts/10</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-[#0f0f0f] px-6 py-12">
+    <div class="mx-auto flex max-w-6xl flex-col gap-10 lg:flex-row lg:justify-between">
+      <div class="max-w-sm">
+        <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white"><img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian</a>
+        <p class="mt-4 text-sm leading-6 text-[#a0a0a0]">A Web Programming final project by Sidney Stone Waroka (NIM 2581010), recreating the homepage of obsidian.md with Tailwind CSS.</p>
+        <p class="mt-5 text-sm text-[#8a8a8a]">© 2026 Sidney Stone Waroka. Obsidian name and logo belong to their owners.</p>
+      </div>
+      <div class="grid grid-cols-2 gap-x-12 gap-y-10 sm:grid-cols-3">
+        <nav aria-label="Pages"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Pages</h2><ul class="mt-3 space-y-2"><li><a href="index.html"  class="text-[15px] font-semibold text-white hover:underline">Home</a></li><li><a href="biodata.html"  class="text-[15px] font-semibold text-white hover:underline">Biodata</a></li><li><a href="contact_us.html"  class="text-[15px] font-semibold text-white hover:underline">Contact us</a></li><li><a href="posts.html"  class="text-[15px] font-semibold text-white hover:underline">Posts</a></li><li><a href="freepage.html"  class="text-[15px] font-semibold text-white hover:underline">Free page</a></li></ul></nav>
+        <nav aria-label="Campus"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Campus</h2><ul class="mt-3 space-y-2"><li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">FTI UNAI<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">UNAI Website<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+        <nav aria-label="Obsidian"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Obsidian</h2><ul class="mt-3 space-y-2"><li><a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">obsidian.md<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://obsidian.md/download" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">Download<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://obsidian.md/help/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">Help<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://forum.obsidian.md" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline">Forum<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menu = document.getElementById('mobile-menu');
+    const openButton = document.getElementById('menu-open');
+    const closeButton = document.getElementById('menu-close');
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      openButton.setAttribute('aria-expanded', String(open));
+      document.body.classList.toggle('overflow-hidden', open);
+      (open ? closeButton : openButton).focus();
+    }
+    openButton.addEventListener('click', () => setMenu(true));
+    closeButton.addEventListener('click', () => setMenu(false));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.classList.contains('hidden')) setMenu(false); });
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', e => { if (e.matches && !menu.classList.contains('hidden')) setMenu(false); });
+
+    // Posts page: fetch one post (NIM 2581010 ends in 10, so post 10)
+    const POST_ID = 10;
+    const loadingBox = document.getElementById('post-loading');
+    const errorBox = document.getElementById('post-error');
+    const card = document.getElementById('post-card');
+    function showOnly(box) {
+      [loadingBox, errorBox, card].forEach(b => b.classList.toggle('hidden', b !== box));
+    }
+    async function loadPost() {
+      showOnly(loadingBox);
+      try {
+        const res = await fetch('https://jsonplaceholder.typicode.com/posts/' + POST_ID);
+        if (!res.ok) throw new Error('The server answered with status ' + res.status + '.');
+        const data = await res.json();
+        if (!data || !data.id) throw new Error('No post was returned.');
+        document.getElementById('post-id').textContent = data.id;
+        document.getElementById('post-user').textContent = data.userId;
+        document.getElementById('post-title').textContent = data.title;
+        document.getElementById('post-body').textContent = data.body;
+        showOnly(card);
+      } catch (err) {
+        document.getElementById('post-error-message').textContent = err.message + ' Please check your internet connection and try again.';
+        showOnly(errorBox);
+      }
+    }
+    document.getElementById('reload-button').addEventListener('click', loadPost);
+    loadPost();
+  </script>
+</body>
+</html>

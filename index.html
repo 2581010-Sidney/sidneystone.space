@@ -1,103 +1,114 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="images/obsidian.png">
-  <title>Obsidian Copy Cat</title>
+  <title>Sidney Stone</title>
 </head>
-
 <body class="bg-[#0f0f0f] font-['Inter',system-ui,sans-serif] text-[#dadada] antialiased [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-2 [&_a:focus-visible]:outline-violet-400 [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-violet-400">
-  <!-- top navigation -->
-  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0f0f0f]/95 backdrop-blur">
-    <div class="mx-auto flex h-[68px] max-w-6xl items-center justify-between px-6 md:h-20">
-      <div class="flex items-center gap-8">
-        <a href="#top" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white">
-          <img src="images/obsidian.png" alt="Obsidian Logo" class="h-9 w-9"> Obsidian
-        </a>
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-black">Skip to content</a>
 
-        <!-- desktop links that is hidden on phones, shown from md up -->
-        <nav aria-label="Main navigation" class="hidden md:block">
-          <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]">
-            <li><a href="#download" class="hover:text-white">Download</a></li>
-            <li><a href="#pricing" class="hover:text-white">Pricing</a></li>
-            <li><a href="#sync" class="hover:text-white">Sync</a></li>
-            <li><a href="#publish" class="hover:text-white">Publish</a></li>
-            <li><a href="https://obsidian.md/enterprise" class="hover:text-white">Enterprise</a></li>
-          </ul>
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0f0f0f]/95 backdrop-blur">
+    <div class="mx-auto flex h-[68px] max-w-6xl items-center justify-between px-6 lg:h-20">
+      <div class="flex items-center gap-8">
+        <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white">
+          <img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian
+        </a>
+        <nav aria-label="Main navigation" class="hidden lg:block">
+          <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]"><li><a href="index.html" aria-current="page" class="rounded px-1 py-1 transition-colors duration-200 text-white">Home</a></li><li><a href="biodata.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Biodata</a></li><li><a href="contact_us.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Contact</a></li><li><a href="posts.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Posts</a></li><li><a href="freepage.html" class="rounded px-1 py-1 transition-colors duration-200 hover:text-white">Free page</a></li></ul>
         </nav>
       </div>
-
       <div class="flex items-center gap-6">
-        <nav aria-label="Community and account" class="hidden md:block">
+        <nav aria-label="Campus links" class="hidden lg:block">
           <ul class="flex items-center gap-6 text-[15px] font-medium text-[#b8b8b8]">
-            <li><a href="#community" class="hover:text-white">Community</a></li>
-            <li><a href="https://obsidian.md/account" class="hover:text-white">Account</a></li>
+            <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-white">FTI UNAI <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="transition-colors duration-200 hover:text-white">UNAI Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
           </ul>
         </nav>
-
-        <!-- hamburger menu for phones -->
-         <button id="menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="rounded-md p-2 text-[#b8b8b8] hover:text-white md:hidden">
-          <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
-            <path d="M3 6h18M3 12h18M3 18h18"/>
-          </svg>
-         </button>
- 
+        <button id="menu-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="rounded-md p-2 text-[#b8b8b8] transition-colors hover:text-white lg:hidden">
+          <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-   <!-- full-screen menu for mobile -->
-   <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu" class="fixed inset-0 z-50 hidden overflow-y-auto bg-[#0f0f0f] md:hidden">
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu" class="fixed inset-0 z-50 hidden overflow-y-auto bg-[#0f0f0f] lg:hidden">
     <div class="flex h-[68px] items-center justify-between px-6">
-      <a href="#top" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white">
-        <img src="images/obsidian.png" alt="Obsidian Logo" class="h-9 w-9"> Obsidian
-      </a>
-      <button id="menu-close" type="button" aria-label="Close menu" class="rounded-md p-2 text-[#b8b8b8] hover:text-white">
-        <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
-          <path d="M5 5l14 14M19 5 5 19"/>
-        </svg>
+      <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white"><img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian</a>
+      <button id="menu-close" type="button" aria-label="Close menu" class="rounded-md p-2 text-[#b8b8b8] transition-colors hover:text-white">
+        <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
       </button>
     </div>
-
     <div class="px-8 pb-10 pt-6">
-      <ul class="grid grid-cols-2 gap-x-6 gap-y-3 text-xl font-semibold text-white" >
-        <li><a href="#download" class="block hover:text-violet-400">Download</a></li>
-        <li><a href="https://obsidian.md/account" class="block hover:text-violet-400">Account</a></li>
-        <li><a href="#sync" class="block hover:text-violet-400">Sync</a></li>
-        <li><a href="#publish" class="block hover:text-violet-400">Publish</a></li>
-        <li><a href="#pricing" class="block hover:text-violet-400">Pricing</a></li>
-        <li><a href="#community" class="block hover:text-violet-400">Community</a></li>
+      <ul class="grid grid-cols-2 gap-x-6 gap-y-4 text-xl font-semibold text-white"><li><a href="index.html" aria-current="page" class="block transition-colors duration-200 text-violet-400">Home</a></li><li><a href="biodata.html" class="block transition-colors duration-200 hover:text-violet-400">Biodata</a></li><li><a href="contact_us.html" class="block transition-colors duration-200 hover:text-violet-400">Contact</a></li><li><a href="posts.html" class="block transition-colors duration-200 hover:text-violet-400">Posts</a></li><li><a href="freepage.html" class="block transition-colors duration-200 hover:text-violet-400">Free page</a></li></ul>
+      <hr class="my-6 border-white/10">
+      <p class="text-sm text-[#a8a8a8]">Campus</p>
+      <ul class="mt-4 grid grid-cols-2 gap-x-6 gap-y-3 text-base font-medium text-white">
+        <li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="block hover:text-violet-400">FTI UNAI <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="block hover:text-violet-400">UNAI Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
       </ul>
     </div>
-   </div>
+  </div>
 
-  <!-- main content -->
-  <main>
-    <!-- top section -->
-    <section id="top" class="relative overflow-hidden px-6 pb-20 pt-20 text-center md:pt-28">
-      <!-- purple glow -->
-      <div class="pointer-events-none absolute inset-x-0 top-0 h-[520px] bg-[radial-gradient(ellipse_at_top,#5b2bd6_0%,#2a1666_40%,transparent_70%)] opacity-60"></div>
-      <div class="relative mx-auto max-w-3xl">
-        <h1 class=" text-5xl font-bold tracking-tight text-white md:text-7xl">Sharpen your thinking.</h1>
-        <p class="mt-5 text-lg text-[#c8c8c8] md:text-xl">The free and flexible app for your private thoughts.</p>
-      
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="relative overflow-hidden px-6 pb-20 pt-20 md:pt-28">
+      <div class="relative mx-auto max-w-5xl">
+        <h1 class="text-5xl font-bold tracking-tight text-white md:text-7xl">Sharpen your thinking.</h1>
+        <p class="mt-5 max-w-xl text-xl text-[#c8c8c8] md:text-3xl md:leading-snug">The free and flexible app for your private thoughts.</p>
+        <div class="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-6">
+          <a href="#download" class="rounded-lg bg-violet-600 px-6 py-3 font-semibold text-white transition-colors duration-200 hover:bg-violet-500 active:scale-[0.98] transition duration-200 ease-in-out ">Get Obsidian for Windows</a>
+          <a href="#download" class="py-3 font-semibold text-violet-400 transition-colors duration-200 hover:text-violet-300">More platforms</a>
+        </div>
+        <p class="mt-6 text-sm text-[#8a8a8a]">Web Programming final project · made by a student of <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="font-semibold text-violet-300 underline underline-offset-4 transition-colors hover:text-violet-200">FTI UNAI<span class="sr-only"> (opens in a new tab)</span></a> · <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="font-semibold text-violet-300 underline underline-offset-4 transition-colors hover:text-violet-200">UNAI Website<span class="sr-only"> (opens in a new tab)</span></a></p>
+      </div>
 
-        <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <a href="#download" class="rounded-lg bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500">Get Obsidian for Windows</a>
-          <a href="#download" class="rounded-lg border border-white/20 bg-white/5 px-6 py-3 font-semibold text-white hover:bg-white/10">More platforms</a>
+      <!-- App mockup -->
+      <div class="relative mx-auto mt-16 max-w-5xl overflow-hidden rounded-xl border border-white/10 bg-[#1e1e1e] text-left shadow-2xl shadow-gray-200/3" role="img" aria-label="Mockup of the Obsidian app showing a note titled Writing is telepathy next to a graph view and file list">
+        <div class="grid md:grid-cols-[200px_1fr_220px]" aria-hidden="true">
+          <div class="hidden border-r border-white/10 bg-[#181818] p-4 text-sm text-[#a0a0a0] md:block">
+            <p class="mb-2 font-medium text-white">Evergreen notes</p>
+            <ul class="space-y-1.5">
+              <li class="cursor-pointer transition-colors hover:text-white">Clippings</li>
+              <li class="cursor-pointer transition-colors hover:text-white">Daily</li>
+              <li class="cursor-pointer transition-colors hover:text-white">Ideas</li>
+              <li class="cursor-pointer text-violet-300 transition-colors hover:text-violet-200">Writing is telepathy</li>
+              <li class="cursor-pointer transition-colors hover:text-white">Projects</li>
+              <li class="cursor-pointer transition-colors hover:text-white">References</li>
+              <li class="cursor-pointer transition-colors hover:text-white">Travel</li>
+              <li class="cursor-pointer transition-colors hover:text-white">Recipes</li>
+            </ul>
+          </div>
+          <div class="p-6 md:p-8">
+            <p class="text-xs text-[#888]">Notes / Evergreen notes</p>
+            <p class="mt-2 text-2xl font-bold text-white">Writing is telepathy</p>
+            <p class="mt-1 text-xs text-violet-300">#evergreen</p>
+            <p class="mt-5 text-lg font-semibold text-white">Ideas can travel through time and space</p>
+            <p class="mt-2 text-sm leading-relaxed text-[#b5b5b5]">Ideas can move between people without being spoken. It takes two places:</p>
+            <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-[#b5b5b5]">
+              <li>A <strong class="text-white">sending place</strong>, where the writer works</li>
+              <li>A <strong class="text-white">receiving place</strong>, where the reader relaxes</li>
+            </ul>
+            <p class="mt-5 text-xs text-[#777]">1 backlink · 206 words</p>
+          </div>
+          <div class="hidden border-l border-white/10 bg-[#181818] p-4 md:block">
+            <p class="mb-2 text-sm font-medium text-white">Graph view</p>
+            <svg viewBox="0 0 200 160" class="w-full">
+              <g stroke="#6b5bb5" stroke-width="1.2"><line x1="100" y1="80" x2="40" y2="40"/><line x1="100" y1="80" x2="160" y2="35"/><line x1="100" y1="80" x2="50" y2="125"/><line x1="100" y1="80" x2="155" y2="120"/><line x1="40" y1="40" x2="50" y2="125"/></g>
+              <g fill="#a78bfa"><circle cx="100" cy="80" r="9"/><circle cx="40" cy="40" r="6"/><circle cx="160" cy="35" r="6"/><circle cx="50" cy="125" r="6"/><circle cx="155" cy="120" r="6"/></g>
+            </svg>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- pricing section -->
+    <!-- PRINCIPLES -->
     <section id="pricing" class="scroll-mt-20 px-6 py-20 md:py-28" aria-labelledby="principles-title">
-      <h2 id="principles-title" class="sr-only">Why Obsidian.</h2>
-      
+      <h2 id="principles-title" class="sr-only">Why Obsidian</h2>
       <div class="mx-auto grid max-w-5xl items-center gap-14 md:grid-cols-2 md:gap-10">
-        <!-- left: three statements -->
         <div class="divide-y divide-white/10">
           <div class="pb-6">
             <h3 class="text-xl font-semibold text-white">Your thoughts are yours.</h3>
@@ -105,402 +116,154 @@
           </div>
           <div class="py-6">
             <h3 class="text-xl font-semibold text-white">Your mind is unique.</h3>
-            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">With <a href="#spark" class="underline underline-offset-4 hover:text-white">thousands of plugins</a> and themes, you can shape Obsidian to fit your unique way of thinking.</p>
+            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">With <a href="#spark" class="underline underline-offset-4 hover:text-white">thousands of plugins</a> and themes, you can shape Obsidian to fit your way of thinking.</p>
           </div>
           <div class="pt-6">
             <h3 class="text-xl font-semibold text-white">Your knowledge should last.</h3>
-            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">Obsidian uses open file formats, so you're never locked in. You own your data for the long term.</p>
+            <p class="mt-1 text-lg leading-8 text-[#bdbdbd] md:text-xl">Obsidian uses open file formats, so you’re never locked in. You own your data for the long term.</p>
           </div>
         </div>
-
-        <!-- right: logo tile, wordmark, download link-->
         <div class="flex flex-col items-center text-center">
-          <div class="flex size-52 items-center justify-center rounded-[2.75rem] bg-[#1e1e1e] sm:size-64">
-            <img src="images/obsidian-logo-without-black.png" alt="Obsidian Icon." class="size-full object-contain">
+          <div class="flex size-52 items-center justify-center rounded-[2.75rem] bg-[#1e1e1e] sm:size-64 shadow-gray-200/3">
+            <img src="images/obsidian-logo-without-black.png" alt="Obsidian app icon: a purple crystal gem on a dark rounded square" class="size-full object-contain">
           </div>
           <p class="mt-10 font-['Syne'] text-4xl font-extrabold tracking-tight text-white sm:text-5xl">Obsidian</p>
           <p class="mt-12 text-xl font-semibold text-white">Free without limits.</p>
-          <a href="https://play.google.com/store/apps/details?id=md.obsidian" class="text-xl font-medium text-violet-400 hover:text-violet-300">Download now</a>
+          <a href="#download" class="text-xl font-medium text-violet-400 hover:text-violet-300 transition duration-200 ease-in-out ">Download now</a>
         </div>
       </div>
     </section>
 
-    <!-- spark section-->
-    <section id="spark" class="scroll-mt-20 px-6 py-24" aria-labelledby="spark-title">
+    <!-- SPARK IDEAS -->
+    <section id="spark" class="scroll-mt-20 px-5 py-24" aria-labelledby="spark-title">
       <div class="mx-auto max-w-6xl">
-        <h2 id="spark-title" class="text-5xl font-semibold tracking-tight text-[#f0f0f0] md:text-6xl">Spark ideas.</h2>
+        <h2 id="spark-title" class="text-4xl font-bold text-white md:text-5xl">Spark ideas.</h2>
         <p class="mt-4 max-w-2xl text-lg text-[#b5b5b5]">From personal notes to journaling, knowledge bases, and project management, Obsidian gives you the tools to come up with ideas and organize them.</p>
 
-      <div class="mt-12 grid gap-6 md:grid-cols-2">
-
-        <!-- CARD 1 -->
-        <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
-          <div class="p-7 pb-0">
-            <h3 class="text-2xl font-semibold text-white">Links</h3>
-            <p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Create connections between your notes. Link anything and everything — ideas, people, places, books, and beyond. Invent your own personal Wikipedia.</p>
-          </div>
-           <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10" role="img" aria-label="Editor mockup: typing [[I thin opens a box suggesting I think therefore I am, Just think about it, Thinking Fast and Slow, and The Thing">
-            <div class="w-[34rem] px-10 pt-12 text-[15px] leading-6 text-white" aria-hidden="true">
-              <p>In <span class="text-violet-400 underline underline-offset-2">Meditations on First Philosophy</span> the philosopher <span class="text-violet-400 underline underline-offset-2">René Descartes</span> describes a series of doubts about the nature of reality, arriving at the famous phrase:</p>
-              <ul class="mt-2 list-disc pl-5 marker:text-[#666]">
-                <li class="relative"><span class="text-violet-300">[[I thin]]</span>
-                   <!-- sugesstion box-->
-                  <ul class="absolute left-0 top-8 z-10 w-60 space-y-0.5 rounded-lg border border-white/10 bg-[#222] p-1.5 text-sm text-[#d6d6d6] shadow-xl">
-                    <li class="rounded-md px-2.5 py-1.5 hover:bg-white/10">I <b class="text-white">thin</b>k therefore I am</li>
-                    <li class="rounded-md px-2.5 py-1.5 hover:bg-white/10">Just <b class="text-white">thin</b>k about it</li>
-                    <li class="rounded-md px-2.5 py-1.5 hover:bg-white/10"><b class="text-white">Thin</b>king, Fast and Slow<span class="block text-xs text-[#8a8a8a]">Books/</span></li>
-                    <li class="rounded-md px-2.5 py-1.5 hover:bg-white/10">The <b class="text-white">Thin</b>g<span class="block text-xs text-[#8a8a8a]">Movies/</span></li>
-                  </ul>
-                </li>
-              </ul>
-              <p class="mt-4">He argues that doubting requires thinking, and therefore, the act of thinking confirms his existence.</p>
-            </div>
-           </div>
-         </article>
-
-         <!-- CARD 2 -->
-        <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
-          <div class="p-7 pb-0">
-            <h3 class="text-2xl font-semibold text-white">Graph</h3>
-            <p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Visualize the relationships between your notes. Find hidden patterns in your thinking through a visually engaging and interactive graph.</p>
-          </div>
-          <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10">
-          <img src="images/graph.png" alt="Graph view of connected notes with Books, René Descartes and Philosophy highlighted" class="h-full w-full object-cover object-left-top">
-          </div>
-        </article>
-
-        <!-- CARD 3 -->
-        <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
-          <div class="p-7 pb-0">
-            <h3 class="text-2xl font-semibold text-white">Canvas</h3>
-            <p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">An infinite space to research, brainstorm, diagram, and lay out your ideas. Canvas is a limitless playground for your mind. <a href="https://obsidian.md/canvas" class="font-semibold text-violet-400 hover:text-violet-300">Learn more</a>.</p>
-          </div>
-          <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10">
-          <img src="images/canvas.png" alt="Obsidian Canvas board with a group of notes comparing two schools of philosophy and portraits of philosophers" class="h-full w-full object-cover object-left-top">
-          </div>
-        </article>
-
-      <!-- CARD 4 -->
-      <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
-          <div class="p-7 pb-0">
-            <h3 class="text-2xl font-semibold text-white">Plugins</h3>
-            <p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Build your ideal thinking space. With thousands of plugins and our open API, it’s easy to tailor Obsidian to fit your personal workflow. <a href="https://community.obsidian.md" class="font-semibold text-violet-400 hover:text-violet-300">Learn more</a>.</p>
-          </div>
-           <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10">
-          <div class="w-[30rem] px-10 pt-10">
-            <p class="pb-4 text-xl font-semibold text-white">Community plugins</p>
-            <ul>
-              <li class="flex items-center justify-between gap-4 border-t border-white/10 py-4">
-                <div>
-                  <p class="text-base text-white">Calendar <span class="text-sm text-[#999]">by Liam Cain</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Calendar view of your daily notes.</p>
-                </div>
-                <label class="relative inline-flex shrink-0 cursor-pointer">
-                  <input type="checkbox" checked class="peer sr-only" aria-label="Calendar plugin">
-                  <span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span>
-                </label>
-              </li>
-              <li class="flex items-center justify-between gap-4 border-t border-white/10 py-4">
-                <div>
-                  <p class="text-base text-white">Kanban <span class="text-sm text-[#999]">by Matthew Meyers</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Markdown-backed kanban boards.</p>
-                </div>
-                <label class="relative inline-flex shrink-0 cursor-pointer">
-                  <input type="checkbox" checked class="peer sr-only" aria-label="Kanban plugin">
-                  <span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span>
-                </label>
-              </li>
-              <li class="flex items-center justify-between gap-4 border-t border-white/10 py-4">
-                <div>
-                  <p class="text-base text-white">Dataview <span class="text-sm text-[#999]">by Michael Brenan</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Advanced queries for the data-obsessed.</p>
-                </div>
-                <label class="relative inline-flex shrink-0 cursor-pointer">
-                  <input type="checkbox" class="peer sr-only" aria-label="Dataview plugin">
-                  <span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span>
-                </label>
-              </li>
-              <li class="flex items-center justify-between gap-4 border-t border-white/10 py-4">
-                <div>
-                  <p class="text-base text-white">Outliner <span class="text-sm text-[#999]">by Viacheslav Slinko</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Work with your lists.</p>
-                </div>
-                <label class="relative inline-flex shrink-0 cursor-pointer">
-                  <input type="checkbox" class="peer sr-only" aria-label="Outliner plugin">
-                  <span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span>
-                </label>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-      
-    </section>
-
-    
-    <section id="sync" class="scroll-mt-20 px-6 py-24" aria-labelledby="sync-title">
-      <div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2"> 
-
-        <!-- heading + three feature buttons -->
-        <div>
-          <h2 id="sync-title" class="text-5xl; font-semibold tracking-tight text-[#f0f0f0] md:text-6xl">Sync securely.</h2>
-          <p class="mt-6 text-xl leading-8 text-[#b4b4b4]">Access your notes on any device, with end-to-end encryption. <a href="https://obsidian.md/sync" class="font-semibold text-violet-400 hover:text-violet-300">Learn more.</a></p>
-
-          <div class="mt-8 space-y-1">
-            <button type="button" data-sync-tab aria-pressed="true" class="flex w-full gap-4 rounded-lg px-4 py-4 text-left text-lg leading-7 text-[#bdbdbd] transition-colors aria-pressed:bg-[#262626]">
-              <svg viewBox="0 0 24 24" class="mt-1 h-5 w-5 shrink-0 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2"/></svg>
-              <span><strong class="font-semibold text-white">Version history.</strong> Easily track changes between revisions, with one year of version history for every note.</span>
-            </button>
-            <button type="button" data-sync-tab aria-pressed="false" class="flex w-full gap-4 rounded-lg px-4 py-4 text-left text-lg leading-7 text-[#bdbdbd] transition-colors aria-pressed:bg-[#262626]">
-              <svg viewBox="0 0 24 24" class="mt-1 h-5 w-5 shrink-0 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/></svg>
-              <span><strong class="font-semibold text-white">Collaboration.</strong> Work with your team on shared files without compromising your private data.</span>
-            </button>
-            <button type="button" data-sync-tab aria-pressed="false" class="flex w-full gap-4 rounded-lg px-4 py-4 text-left text-lg leading-7 text-[#bdbdbd] transition-colors aria-pressed:bg-[#262626]">
-              <svg viewBox="0 0 24 24" class="mt-1 h-5 w-5 shrink-0 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>
-              <span><strong class="font-semibold text-white">Fine-grained control.</strong> Decide which files and preferences you want to sync to which devices.</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- purple card with three panels (only one visible at a time)-->
-        <div class="relative h-[34rem] overflow-hidden rounded-[2rem] bg-[#a78bfa]">
-
-          <div data-sync-panel class="absolute bottom-0 left-6 right-0 top-6 bg-white text-[#222] sm:left-12 sm:top-12">
-            <div class="grid h-full sm:grid-cols-[250px_1fr]">
-              <div class="px-5 pt-8 sm:px-8">
-                <p class="border-b border-[#e5e5e5] pb-4 text-xl font-medium">Version history</p>
-                <ul class="mt-3 space-y-1 text-[13px] text-[#666]">
-                  <li class="flex items-center gap-3 rounded-lg px-3 py-3"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-green-500 text-[11px] font-semibold text-white">LC</span>Nov 28, 2026 8:48 AM</li>
-                  <li class="flex items-center gap-3 rounded-lg px-3 py-3"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-red-400 text-[11px] font-semibold text-white">TG</span>Nov 26, 2026 12:24 PM</li>
-                  <li class="flex items-center gap-3 rounded-lg bg-[#f1f2f4] px-3 py-3 font-semibold text-[#222]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-violet-500 text-[11px] font-semibold text-white">SA</span>Nov 25, 2026 6:19 PM</li>
-                  <li class="flex items-center gap-3 rounded-lg px-3 py-3"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-green-500 text-[11px] font-semibold text-white">LC</span>Nov 24, 2026 3:02 PM</li>
-                  <li class="flex items-center gap-3 rounded-lg px-3 py-3"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-red-400 text-[11px] font-semibold text-white">TG</span>Nov 22, 2026 9:15 AM</li>
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+          <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
+            <div class="p-7 pb-0"><h3 class="text-2xl font-semibold text-white">Links</h3><p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Create connections between your notes. Link anything and everything — ideas, people, places, books, and beyond. Invent your own personal Wikipedia.</p></div>
+            <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10" role="img" aria-label="Editor mockup: typing [[I thin opens a suggestion box listing I think therefore I am, Just think about it, Thinking Fast and Slow, and The Thing">
+              <div class="w-[34rem] px-10 pt-12 text-[15px] leading-6 text-white" aria-hidden="true">
+                <p>In <span class="text-violet-400 underline underline-offset-2">Meditations on First Philosophy</span> the philosopher <span class="text-violet-400 underline underline-offset-2">René Descartes</span> describes a series of doubts about the nature of reality, arriving at the famous phrase:</p>
+                <ul class="mt-2 list-disc pl-5 marker:text-[#777]">
+                  <li class="relative"><span class="text-violet-300">[[I thin]]</span>
+                    <ul class="absolute left-0 top-8 z-10 w-60 space-y-0.5 rounded-lg border border-white/10 bg-[#222] p-1.5 text-sm text-[#d6d6d6] shadow-xl [&:has(li:hover)>li:first-child:not(:hover)]:bg-transparent"><li class="rounded-md px-2.5 py-1.5 transition-colors hover:bg-white/10 group-hover/card:bg-white/10">I <b class="font-semibold text-white">thin</b>k therefore I am</li><li class="rounded-md px-2.5 py-1.5 transition-colors hover:bg-white/10">Just <b class="font-semibold text-white">thin</b>k about it</li><li class="rounded-md px-2.5 py-1.5 transition-colors hover:bg-white/10"><b class="font-semibold text-white">Thin</b>king, Fast and Slow<span class="block text-xs text-[#8a8a8a]">Books/</span></li><li class="rounded-md px-2.5 py-1.5 transition-colors hover:bg-white/10">The <b class="font-semibold text-white">Thin</b>g<span class="block text-xs text-[#8a8a8a]">Movies/</span></li></ul>
+                  </li>
                 </ul>
-              </div>
-              <div class="hidden border-l border-[#e5e5e5] bg-[#fafafa] p-6 font-mono text-[12px] leading-5 sm:block">
-                <p class="mt-4 pl-4 text-[#666]"># Writing is telepathy</p>
-                <p class="mt-8 rounded-md bg-[#fbe4e1] px-2 py-1.5 text-[#dc2626]">- Obsidian saves notes as text files.</p>
-                <p class="mt-1 rounded-md bg-[#e1f3e6] px-2 py-1.5 text-[#16a34a]">+ Obsidian stores your notes locally as plain text Markdown files.</p>
-                <p class="mt-8 pl-3 text-[#666]">- Create links between your notes</p>
-                <p class="mt-2 pl-3 text-[#666]">- Use tags to organize your ideas</p>
-                <p class="mt-1 rounded-md bg-[#e1f3e6] px-2 py-1.5 text-[#16a34a]">+ - Build your own personal wiki</p>
+                <p class="mt-4">He argues that doubting requires thinking, and therefore, the act of thinking confirms his existence.</p>
               </div>
             </div>
-          </div>
+          </article>
 
-          <!-- PANEL 2: Shared vaults (hidden at first) -->
-          <div data-sync-panel class="absolute bottom-0 left-6 right-0 top-6 hidden bg-white text-[#222] sm:left-12 sm:top-12">
-            <div class="px-6 pt-8 sm:px-8">
-              <p class="border-b border-[#e5e5e5] pb-4 text-xl font-medium">Shared vaults</p>
-              <label class="mt-4 block">
-                <span class="sr-only">Invite by email</span>
-                <input type="email" placeholder="Invite by email..." class="w-full rounded-lg border border-[#e0e0e0] px-3 py-2 text-sm text-[#222] placeholder:text-[#999] focus-visible:outline-2 focus-visible:outline-violet-500">
-              </label>
-              <ul class="mt-4 border-t border-[#e5e5e5] text-sm">
-                <li class="flex items-center gap-3 border-b border-[#e5e5e5] py-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-indigo-500 text-[11px] font-semibold text-white">EX</span><span class="font-medium">Erica Xu</span><span class="ml-auto text-xs text-[#6b6b6b]">Owner</span></li>
-                <li class="flex items-center gap-3 border-b border-[#e5e5e5] py-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-violet-500 text-[11px] font-semibold text-white">SA</span><span class="font-medium">Steph Ango</span><span class="ml-auto text-xs text-[#6b6b6b]">Can edit</span></li>
-                <li class="flex items-center gap-3 border-b border-[#e5e5e5] py-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-green-500 text-[11px] font-semibold text-white">LC</span><span class="font-medium">Liam Cain</span><span class="ml-auto text-xs text-[#999]">Can edit</span></li>
-                <li class="flex items-center gap-3 border-b border-[#e5e5e5] py-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-red-400 text-[11px] font-semibold text-white">TG</span><span class="font-medium">Tony Grosinger</span><span class="ml-auto text-xs text-[#999]">Can edit</span></li>
-              </ul>
-            </div>
-          </div>
+          <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
+            <div class="p-7 pb-0"><h3 class="text-2xl font-semibold text-white">Graph</h3><p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Visualize the relationships between your notes. Find hidden patterns in your thinking through a visually engaging and interactive graph.</p></div>
+            <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10"><img src="images/graph.png" alt="Graph view of connected notes with Books, René Descartes and Philosophy highlighted" class="h-full w-full object-cover object-left-top"></div>
+          </article>
 
-          <!-- PANEL 3: Selective sync (hidden at first) -->
-          <div data-sync-panel class="absolute bottom-0 left-6 right-0 top-6 hidden bg-white text-[#222] sm:left-12 sm:top-12">
-            <div class="px-6 pt-8 sm:px-8">
-              <p class="border-b border-[#e5e5e5] pb-4 text-xl font-medium">Selective sync</p>
-              <ul>
-                <li class="flex items-center justify-between border-b border-[#e5e5e5] py-4">
-                  <div><p class="text-sm font-medium">Images</p><p class="mt-1 text-xs text-[#6b6b6b]">Sync image files to this device</p></div>
-                  <label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" checked class="peer sr-only" aria-label="Sync image files"><span class="block h-6 w-11 rounded-full bg-[#d4d4d4] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-500"></span></label>
-                </li>
-                <li class="flex items-center justify-between border-b border-[#e5e5e5] py-4">
-                  <div><p class="text-sm font-medium">Audio</p><p class="mt-1 text-xs text-[#6b6b6b]">Sync audio files to this device</p></div>
-                  <label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" checked class="peer sr-only" aria-label="Sync audio files"><span class="block h-6 w-11 rounded-full bg-[#d4d4d4] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-500"></span></label>
-                </li>
-                <li class="flex items-center justify-between border-b border-[#e5e5e5] py-4">
-                  <div><p class="text-sm font-medium">Video</p><p class="mt-1 text-xs text-[#6b6b6b]">Sync video files to this device</p></div>
-                  <label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" class="peer sr-only" aria-label="Sync video files"><span class="block h-6 w-11 rounded-full bg-[#d4d4d4] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-500"></span></label>
-                </li>
-                <li class="flex items-center justify-between border-b border-[#e5e5e5] py-4">
-                  <div><p class="text-sm font-medium">PDFs</p><p class="mt-1 text-xs text-[#6b6b6b]">Sync PDF files to this device</p></div>
-                  <label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" checked class="peer sr-only" aria-label="Sync PDF files"><span class="block h-6 w-11 rounded-full bg-[#d4d4d4] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-500"></span></label>
-                </li>
-              </ul>
+          <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
+            <div class="p-7 pb-0"><h3 class="text-2xl font-semibold text-white">Canvas</h3><p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">An infinite space to research, brainstorm, diagram, and lay out your ideas. Canvas is a limitless playground for your mind. <a href="https://obsidian.md/canvas" class="font-semibold text-violet-400 hover:text-violet-300">Learn more</a>.</p></div>
+            <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10">
+              <img src="images/canvas.png" alt="Obsidian Canvas board: a Lecture 1 group comparing rationalists and empiricists, a note about Descartes, and portraits of philosophers" class="h-full w-full object-cover object-left-top">
             </div>
-          </div>
+          </article>
+
+          <article class="group/card relative flex h-[34rem] flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1d1d1d]">
+            <div class="p-7 pb-0"><h3 class="text-2xl font-semibold text-white">Plugins</h3><p class="mt-2 text-lg leading-7 text-[#a9a9a9] md:text-xl md:leading-8">Build your ideal thinking space. With thousands of plugins and our open API, it’s easy to tailor Obsidian to fit your personal workflow. <a href="https://community.obsidian.md" class="font-semibold text-violet-400 hover:text-violet-300">Learn more</a>.</p></div>
+            <div class="ml-6 mt-8 flex-1 overflow-hidden rounded-tl-xl bg-[#141414] sm:ml-10">
+              <div class="w-[30rem] px-10 pt-10">
+                <p class="pb-4 text-xl font-semibold text-white">Community plugins</p>
+                <ul><li class="flex items-center justify-between gap-4 border-t border-white/10 py-4"><div><p class="text-base text-white">Calendar <span class="text-sm text-[#999]">by Liam Cain</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Calendar view of your daily notes.</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" checked class="peer sr-only" aria-label="Calendar plugin"><span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span></label></li><li class="flex items-center justify-between gap-4 border-t border-white/10 py-4"><div><p class="text-base text-white">Kanban <span class="text-sm text-[#999]">by Matthew Meyers</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Markdown-backed kanban boards.</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" checked class="peer sr-only" aria-label="Kanban plugin"><span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span></label></li><li class="flex items-center justify-between gap-4 border-t border-white/10 py-4"><div><p class="text-base text-white">Dataview <span class="text-sm text-[#999]">by Michael Brenan</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Advanced queries for the data-obsessed.</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" class="peer sr-only" aria-label="Dataview plugin"><span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span></label></li><li class="flex items-center justify-between gap-4 border-t border-white/10 py-4"><div><p class="text-base text-white">Outliner <span class="text-sm text-[#999]">by Viacheslav Slinko</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Work with your lists.</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" class="peer sr-only" aria-label="Outliner plugin"><span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span></label></li><li class="flex items-center justify-between gap-4 border-t border-white/10 py-4"><div><p class="text-base text-white">Tasks <span class="text-sm text-[#999]">by Martin Schenck and Clare Macrae</span></p><p class="mt-1 text-sm text-[#a0a0a0]">Track tasks across your entire vault.</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" class="peer sr-only" aria-label="Tasks plugin"><span class="block h-6 w-11 rounded-full bg-[#444] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-400"></span></label></li></ul>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- publish section -->
+    <!-- SYNC -->
+    <section id="sync" class="scroll-mt-20 px-6 py-24" aria-labelledby="sync-title">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
+        <div>
+          <h2 id="sync-title" class="text-5xl font-semibold tracking-tight text-[#f0f0f0] md:text-6xl">Sync securely.</h2>
+          <p class="mt-6 text-xl leading-8 text-[#b4b4b4]">Access your notes on any device, secured with end-to-end encryption. <a href="https://obsidian.md/sync" class="font-semibold text-violet-400 hover:text-violet-300 transition duration-200 ease-in-out ">Learn more.</a></p>
+          <div class="mt-8 space-y-1">
+            <button type="button" data-sync-tab aria-pressed="true" class="flex w-full gap-4 rounded-lg px-4 py-4 text-left text-lg leading-7 text-[#bdbdbd] transition-colors transition duration-200 ease-in-out  aria-pressed:bg-[#262626] focus-visible:outline-2 focus-visible:outline-violet-400"><svg viewBox="0 0 24 24" class="mt-1 h-5 w-5 shrink-0 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2"/></svg><span><strong class="font-semibold text-white">Version history.</strong> Easily track changes between revisions, with one year of version history for every note.</span></button>
+            <button type="button" data-sync-tab aria-pressed="false" class="flex w-full gap-4 rounded-lg px-4 py-4 text-left text-lg leading-7 text-[#bdbdbd] transition-colors transition duration-200 ease-in-out aria-pressed:bg-[#262626] focus-visible:outline-2 focus-visible:outline-violet-400"><svg viewBox="0 0 24 24" class="mt-1 h-5 w-5 shrink-0 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/></svg><span><strong class="font-semibold text-white">Collaboration.</strong> Work with your team on shared files without compromising your private data.</span></button>
+            <button type="button" data-sync-tab aria-pressed="false" class="flex w-full gap-4 rounded-lg px-4 py-4 text-left text-lg leading-7 text-[#bdbdbd] transition-colors transition duration-200 ease-in-out aria-pressed:bg-[#262626] focus-visible:outline-2 focus-visible:outline-violet-400"><svg viewBox="0 0 24 24" class="mt-1 h-5 w-5 shrink-0 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2h-.4a2 2 0 0 0-2 2v.2a2 2 0 0 1-1 1.7l-.4.2a2 2 0 0 1-2 0l-.2-.1a2 2 0 0 0-2.7.7l-.2.4a2 2 0 0 0 .7 2.7l.2.1a2 2 0 0 1 1 1.7v.5a2 2 0 0 1-1 1.7l-.2.1a2 2 0 0 0-.7 2.7l.2.4a2 2 0 0 0 2.7.7l.2-.1a2 2 0 0 1 2 0l.4.2a2 2 0 0 1 1 1.7v.2a2 2 0 0 0 2 2h.4a2 2 0 0 0 2-2v-.2a2 2 0 0 1 1-1.7l.4-.2a2 2 0 0 1 2 0l.2.1a2 2 0 0 0 2.7-.7l.2-.4a2 2 0 0 0-.7-2.7l-.2-.1a2 2 0 0 1-1-1.7v-.5a2 2 0 0 1 1-1.7l.2-.1a2 2 0 0 0 .7-2.7l-.2-.4a2 2 0 0 0-2.7-.7l-.2.1a2 2 0 0 1-2 0l-.4-.2a2 2 0 0 1-1-1.7V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span><strong class="font-semibold text-white">Fine-grained control.</strong> Decide which files and preferences you want to sync to which devices.</span></button>
+          </div>
+        </div>
+        <div class="relative h-[34rem] overflow-hidden rounded-[2rem] bg-[#a78bfa]">
+            <div data-sync-panel class="absolute bottom-0 left-6 right-0 top-6 bg-white text-[#222] sm:left-12 sm:top-12">
+              <div class="grid h-full sm:grid-cols-[250px_1fr]">
+                <div class="px-5 pt-8 sm:px-8"><p class="border-b border-[#e5e5e5] pb-4 text-xl font-medium">Version history</p><ul class="mt-3 space-y-1"><li class="flex items-center gap-3 rounded-lg px-3 py-3 text-[13px] text-[#777]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#22c55e">LC</span>Nov 28, 2026 8:48 AM</li><li class="flex items-center gap-3 rounded-lg px-3 py-3 text-[13px] text-[#777]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#f87171">TG</span>Nov 26, 2026 12:24 PM</li><li class="flex items-center gap-3 rounded-lg px-3 py-3 text-[13px] bg-[#f1f2f4] font-semibold text-[#222]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#8b5cf6">SA</span>Nov 25, 2026 6:19 PM</li><li class="flex items-center gap-3 rounded-lg px-3 py-3 text-[13px] text-[#777]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#22c55e">LC</span>Nov 24, 2026 3:02 PM</li><li class="flex items-center gap-3 rounded-lg px-3 py-3 text-[13px] text-[#777]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#f87171">TG</span>Nov 22, 2026 9:15 AM</li><li class="flex items-center gap-3 rounded-lg px-3 py-3 text-[13px] text-[#777]"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#8b5cf6">SA</span>Nov 20, 2026 7:30 PM</li></ul></div>
+                <div class="hidden border-l border-[#e5e5e5] bg-[#fafafa] p-6 font-mono text-[12px] leading-5 sm:block">
+                  <p class="mt-4 pl-4 text-[#666]"># Writing is telepathy</p>
+                  <p class="mt-8 rounded-md bg-[#fbe4e1] px-2 py-1.5 text-[#dc2626]">- Obsidian saves notes as text files.</p>
+                  <p class="mt-1 rounded-md bg-[#e1f3e6] px-2 py-1.5 text-[#16a34a]">+ Obsidian stores your notes locally as plain text Markdown files.</p>
+                  <p class="mt-8 pl-3 text-[#666]">- Create links between your notes</p>
+                  <p class="mt-2 pl-3 text-[#666]">- Use tags to organize your ideas</p>
+                  <p class="mt-1 rounded-md bg-[#e1f3e6] px-2 py-1.5 text-[#16a34a]">+ - Build your own personal wiki</p>
+                </div>
+              </div>
+            </div>
+            <div data-sync-panel class="absolute bottom-0 left-6 right-0 top-6 hidden bg-white text-[#222] sm:left-12 sm:top-12">
+              <div class="px-6 pt-8 sm:px-8"><p class="border-b border-[#e5e5e5] pb-4 text-xl font-medium">Shared vaults</p>
+                <label class="mt-4 block"><span class="sr-only">Invite by email</span><input type="email" placeholder="Invite by email..." class="w-full rounded-lg border border-[#e0e0e0] px-3 py-2 text-sm text-[#222] placeholder:text-[#999] focus-visible:outline-2 focus-visible:outline-violet-500"></label>
+                <ul class="mt-4 border-t border-[#e5e5e5]"><li class="flex items-center gap-3 border-b border-[#e5e5e5] py-4 text-sm"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#6366f1">EX</span><span class="font-medium">Erica Xu</span><span class="ml-auto text-xs text-[#999]">Owner</span></li><li class="flex items-center gap-3 border-b border-[#e5e5e5] py-4 text-sm"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#8b5cf6">SA</span><span class="font-medium">Steph Ango</span><span class="ml-auto text-xs text-[#999]">Can edit</span></li><li class="flex items-center gap-3 border-b border-[#e5e5e5] py-4 text-sm"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#22c55e">LC</span><span class="font-medium">Liam Cain</span><span class="ml-auto text-xs text-[#999]">Can edit</span></li><li class="flex items-center gap-3 border-b border-[#e5e5e5] py-4 text-sm"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold text-white" style="background:#f87171">TG</span><span class="font-medium">Tony Grosinger</span><span class="ml-auto text-xs text-[#999]">Can edit</span></li></ul>
+              </div>
+            </div>
+            <div data-sync-panel class="absolute bottom-0 left-6 right-0 top-6 hidden bg-white text-[#222] sm:left-12 sm:top-12">
+              <div class="px-6 pt-8 sm:px-8"><p class="border-b border-[#e5e5e5] pb-4 text-xl font-medium">Selective sync</p><ul><li class="flex items-center justify-between border-b border-[#e5e5e5] py-4"><div><p class="text-sm font-medium">Images</p><p class="mt-1 text-xs text-[#888]">Sync image files to this device</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" checked class="peer sr-only" aria-label="Sync images files"><span class="block h-6 w-11 rounded-full bg-[#d4d4d4] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-500"></span></label></li><li class="flex items-center justify-between border-b border-[#e5e5e5] py-4"><div><p class="text-sm font-medium">Audio</p><p class="mt-1 text-xs text-[#888]">Sync audio files to this device</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" checked class="peer sr-only" aria-label="Sync audio files"><span class="block h-6 w-11 rounded-full bg-[#d4d4d4] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-500"></span></label></li><li class="flex items-center justify-between border-b border-[#e5e5e5] py-4"><div><p class="text-sm font-medium">Video</p><p class="mt-1 text-xs text-[#888]">Sync video files to this device</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" class="peer sr-only" aria-label="Sync video files"><span class="block h-6 w-11 rounded-full bg-[#d4d4d4] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-500"></span></label></li><li class="flex items-center justify-between border-b border-[#e5e5e5] py-4"><div><p class="text-sm font-medium">PDFs</p><p class="mt-1 text-xs text-[#888]">Sync PDF files to this device</p></div><label class="relative inline-flex shrink-0 cursor-pointer"><input type="checkbox" checked class="peer sr-only" aria-label="Sync pdfs files"><span class="block h-6 w-11 rounded-full bg-[#d4d4d4] transition after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition peer-checked:bg-violet-500 peer-checked:after:translate-x-5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-violet-500"></span></label></li></ul></div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLISH -->
     <section id="publish" class="scroll-mt-20 px-6 py-24" aria-labelledby="publish-title">
       <div class="mx-auto max-w-5xl">
         <h2 id="publish-title" class="text-5xl font-semibold tracking-tight text-[#f0f0f0] md:text-6xl">Publish instantly.</h2>
-        <p class="mt-6 max-w-3xl text-xl leading-8 text-[#b4b4b4]">Turn your notes into an online wiki, knowledge base, documentation, or digital garden. <a href="https://obsidian.md/publish" class="font-semibold text-violet-400 hover:text-violet-300">Learn more.</a></p>
-
+        <p class="mt-6 max-w-3xl text-xl leading-8 text-[#b4b4b4]">Turn your notes into an online wiki, knowledge base, documentation, or digital garden. <a href="https://obsidian.md/publish" class="font-semibold text-violet-400 hover:text-violet-300 transition duration-200 ease-in-out ">Learn more.</a></p>
         <div class="mt-12 grid gap-10 md:grid-cols-3">
-          <div>
-            <svg viewBox="0 0 24 24" class="h-6 w-6 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M18.4 2.6a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z"/></svg>
-            <h3 class="mt-4 text-lg font-semibold text-white">Seamless editing</h3>
-            <p class="mt-2 text-[17px] leading-7 text-[#b4b4b4]">Publish your notes instantly from the Obsidian app, and make it easy for readers to explore your web of ideas.</p>
-          </div>
-          <div>
-            <svg viewBox="0 0 24 24" class="h-6 w-6 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2a2 2 0 0 0-1.5 3.3c.6.7.4 1.7-.5 2.2-.6.3-1.3.5-2 .5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16.5" cy="11" r="1"/></svg>
-            <h3 class="mt-4 text-lg font-semibold text-white">Customization</h3>
-            <p class="mt-2 text-[17px] leading-7 text-[#b4b4b4]">Control the look and feel of your site with themes, custom domains, password protection, and more.</p>
-          </div>
-          <div>
-            <svg viewBox="0 0 24 24" class="h-6 w-6 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg>
-            <h3 class="mt-4 text-lg font-semibold text-white">Optimized for performance</h3>
-            <p class="mt-2 text-[17px] leading-7 text-[#b4b4b4]">Obsidian Publish sites are fast, mobile-friendly, and optimized for SEO, no configuration required.</p>
-          </div>
+          <div><svg viewBox="0 0 24 24" class="h-6 w-6 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M18.4 2.6a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z"/></svg><h3 class="mt-4 text-lg font-semibold text-white">Seamless editing</h3><p class="mt-2 text-[17px] leading-7 text-[#b4b4b4]">Publish your notes instantly from the Obsidian app, and make it easy for readers to explore your web of ideas.</p></div>
+          <div><svg viewBox="0 0 24 24" class="h-6 w-6 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2a2 2 0 0 0-1.500 3.300c.600.700.400 1.700-.500 2.200-.600.300-1.300.500-2 .500z"/><circle cx="7.500" cy="11" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16.500" cy="11" r="1"/></svg><h3 class="mt-4 text-lg font-semibold text-white">Customization</h3><p class="mt-2 text-[17px] leading-7 text-[#b4b4b4]">Control the look and feel of your site with themes, custom domains, password protection, and more.</p></div>
+          <div><svg viewBox="0 0 24 24" class="h-6 w-6 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg><h3 class="mt-4 text-lg font-semibold text-white">Optimized for performance</h3><p class="mt-2 text-[17px] leading-7 text-[#b4b4b4]">Obsidian Publish sites are fast, mobile-friendly, and optimized for SEO, no configuration required.</p></div>
         </div>
-
         <figure class="mt-14">
           <div class="relative overflow-hidden rounded-xl">
-            <img src="images/publish-example-dark.png" alt="Screenshot of the Obsidian Help site, built with Obsidian Publish, showing the Themes page with a sidebar, the article and an interactive graph" class="block w-full">
+            <img src="images/publish-example-dark.png" width="2899" height="1757" alt="Screenshot of the Obsidian Help site, built with Obsidian Publish, showing the Themes page with a sidebar, the article and an interactive graph" class="block w-full">
             <div class="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-[#0f0f0f] via-[#0f0f0f]/70 to-transparent"></div>
           </div>
-          <figcaption class="mt-6 text-center text-base text-[#b4b4b4]">Explore the <a href="https://obsidian.md/help/" class="underline underline-offset-4 hover:text-white">Obsidian Help</a> site, powered by <a href="https://obsidian.md/publish" class="underline underline-offset-4 hover:text-white">Obsidian Publish</a>.</figcaption>
+          <figcaption class="mt-8 text-center text-base text-[#b4b4b4]">Explore the <a href="https://obsidian.md/help/" class="underline underline-offset-4 hover:text-white transition duration-200 ease-in-out ">Obsidian Help</a> site, powered by <a href="https://obsidian.md/publish" class="underline underline-offset-4 hover:text-white transition duration-200 ease-in-out ">Obsidian Publish</a>.</figcaption>
         </figure>
       </div>
     </section>
 
-
-    <!-- call to action -->
+    <!-- CTA -->
     <section id="download" class="scroll-mt-20 px-6 pb-20 pt-24 text-center" aria-labelledby="cta-title">
-      <h2 id="cta-title" class="text-5xl font-semibold tracking-tight text-[#f0f0f0] md:text-6xl">It's your time to shine.</h2>
-      <a href="https://obsidian.md/download" class="mt-10 inline-block rounded-md bg-violet-600 px-8 py-3 text-base font-semibold text-white hover:bg-violet-500">Get Obsidian</a>
+      <h2 id="cta-title" class="text-5xl font-semibold tracking-tight text-[#f0f0f0] md:text-6xl">It’s your time to shine.</h2>
+      <a href="https://obsidian.md/download" class="mt-10 inline-block rounded-md bg-violet-600 px-8 py-3 text-base font-semibold text-white hover:bg-violet-500 transition duration-200 ease-in-out ">Get Obsidian</a>
     </section>
 
-    <!-- community cards -->
+    <!-- COMMUNITY -->
     <section id="community" class="scroll-mt-20 px-6 pb-24" aria-labelledby="community-title">
       <h2 id="community-title" class="sr-only">Community</h2>
-      <div class="mx-auto grid max-w-[1120px] gap-6 md:grid-cols-3">
-
-        <a href="https://discord.gg/obsidianmd" class="group block rounded-lg border border-white/10 bg-[#1e1e1e] p-6 transition-colors hover:bg-[#262626] focus-visible:bg-[#262626]">
-          <h3 class="text-lg font-semibold text-white transition-colors group-hover:text-violet-400 group-focus-visible:text-violet-400">Join us on Discord</h3>
-          <p class="mt-2 text-[17px] leading-6 text-[#b4b4b4]">Get help, ask questions, meet other Obsidian users, and learn about their setup.</p>
-        </a>
-
-        <a href="https://forum.obsidian.md/" class="group block rounded-lg border border-white/10 bg-[#1e1e1e] p-6 transition-colors hover:bg-[#262626] focus-visible:bg-[#262626]">
-          <h3 class="text-lg font-semibold text-white transition-colors group-hover:text-violet-400 group-focus-visible:text-violet-400">Discussion forum</h3>
-          <p class="mt-2 text-[17px] leading-6 text-[#b4b4b4]">Post feature requests, report bugs, and explore in-depth discussions about knowledge management.</p>
-        </a>
-
-        <a href="https://docs.obsidian.md" class="group block rounded-lg border border-white/10 bg-[#1e1e1e] p-6 transition-colors hover:bg-[#262626] focus-visible:bg-[#262626]">
-          <h3 class="text-lg font-semibold text-white transition-colors group-hover:text-violet-400 group-focus-visible:text-violet-400">Developer docs</h3>
-          <p class="mt-2 text-[17px] leading-6 text-[#b4b4b4]">Learn how to build your own Obsidian plugins and themes, using our open API and documentation.</p>
-        </a>
-
-      </div>
+      <div class="mx-auto grid max-w-[1120px] gap-6 md:grid-cols-3"><a href="https://discord.gg/obsidianmd" class="group block rounded-lg border border-white/10 bg-[#1e1e1e] p-6 transition-colors hover:bg-[#262626] focus-visible:bg-[#262626]"><h3 class="text-lg font-semibold text-white transition-colors group-hover:text-violet-400 group-focus-visible:text-violet-400 transition duration-200 ease-in-out ">Join us on Discord</h3><p class="mt-2 text-[17px] leading-6 text-[#b4b4b4]">Get help, ask questions, meet other Obsidian users, and learn about their setup.</p></a><a href="https://forum.obsidian.md/" class="group block rounded-lg border border-white/10 bg-[#1e1e1e] p-6 transition-colors hover:bg-[#262626] focus-visible:bg-[#262626]"><h3 class="text-lg font-semibold text-white transition-colors group-hover:text-violet-400 group-focus-visible:text-violet-400 transition duration-200 ease-in-out">Discussion forum</h3><p class="mt-2 text-[17px] leading-6 text-[#b4b4b4]">Post feature requests, report bugs, and explore in-depth discussions about knowledge management.</p></a><a href="https://docs.obsidian.md" class="group block rounded-lg border border-white/10 bg-[#1e1e1e] p-6 transition-colors hover:bg-[#262626] focus-visible:bg-[#262626]"><h3 class="text-lg font-semibold text-white transition-colors group-hover:text-violet-400 group-focus-visible:text-violet-400 transition duration-200 ease-in-out">Developer docs</h3><p class="mt-2 text-[17px] leading-6 text-[#b4b4b4]">Learn how to build your own Obsidian plugins and themes, using our open API and documentation.</p></a></div>
     </section>
   </main>
 
-  <footer class="border-t border-white/10 bg-[#0f0f0f] px-6 py-12">
-    <div class="mx-auto flex max-w-6xl flex-col gap-12 lg:flex-row lg:justify-between">
-
-      <!-- left: logo, social links, language, copyright -->
-      <div>
-        <a href="#top" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white">
-          <img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian
-        </a>
-
-        <p class="mt-5 text-sm text-[#a0a0a0]">Follow us</p>
-        <ul class="mt-2 grid w-fit grid-cols-2 gap-x-6 gap-y-1 text-sm font-semibold text-white">
-          <li><a href="https://discord.com/invite/obsidianmd" class="hover:underline">Discord</a></li>
-          <li><a href="https://x.com/obsdmd" class="hover:underline">Twitter</a></li>
-          <li><a href="https://bsky.app/profile/obsidian.md" class="hover:underline">Bluesky</a></li>
-          <li><a href="https://www.threads.net/@obsdmd" class="hover:underline">Threads</a></li>
-          <li><a href="https://mas.to/@obsidian" class="hover:underline">Mastodon</a></li>
-          <li><a href="https://www.youtube.com/@obsdmd" class="hover:underline">YouTube</a></li>
-          <li><a href="https://github.com/obsidianmd" class="hover:underline">GitHub</a></li>
-        </ul>
-
-        <!-- language button (opens upward, no JavaScript needed) -->
-        <details class="group relative mt-5 w-40">
-          <summary class="flex cursor-pointer list-none items-center justify-between gap-2 rounded-md border border-white/10 bg-[#161616] px-3 py-2 text-sm text-[#b8b8b8] hover:text-white focus-visible:outline-2 focus-visible:outline-violet-400 [&::-webkit-details-marker]:hidden">
-            <span class="flex items-center gap-2">
-              <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
-              English
-            </span>
-            <svg viewBox="0 0 24 24" class="h-4 w-4 transition group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-          </summary>
-          <ul class="absolute bottom-full left-0 z-10 mb-2 w-40 rounded-lg border border-white/10 bg-[#161616] py-1 shadow-xl">
-            <li><a href="https://obsidian.md" class="block bg-white/10 px-4 py-2 text-sm font-semibold text-white">English</a></li>
-            <li><a href="https://obsidian.md/ja" class="block px-4 py-2 text-sm text-[#d0d0d0] hover:bg-white/10 hover:text-white">日本語</a></li>
-            <li><a href="https://obsidian.md/de" class="block px-4 py-2 text-sm text-[#d0d0d0] hover:bg-white/10 hover:text-white">Deutsch</a></li>
-            <li><a href="https://obsidian.md/fr" class="block px-4 py-2 text-sm text-[#d0d0d0] hover:bg-white/10 hover:text-white">Français</a></li>
-            <li><a href="https://obsidian.md/es" class="block px-4 py-2 text-sm text-[#d0d0d0] hover:bg-white/10 hover:text-white">Español</a></li>
-          </ul>
-        </details>
-
-        <p class="mt-5 text-sm text-[#a0a0a0]">© 2026 Obsidian</p>
+    <footer class="border-t border-white/10 bg-[#0f0f0f] px-6 py-12">
+    <div class="mx-auto flex max-w-6xl flex-col gap-10 lg:flex-row lg:justify-between">
+      <div class="max-w-sm">
+        <a href="index.html" class="flex items-center gap-2 font-['Syne'] text-[22px] font-extrabold tracking-tight text-white"><img src="images/obsidian.png" alt="Obsidian logo" class="h-9 w-9"> Obsidian</a>
+        <p class="mt-4 text-sm leading-6 text-[#a0a0a0]">A Web Programming final project by Sidney Stone Waroka (NIM 2581010), recreating the homepage of obsidian.md with Tailwind CSS.</p>
+        <p class="mt-5 text-sm text-[#8a8a8a]">© 2026 Sidney Stone Waroka. Obsidian name and logo belong to their owners.</p>
       </div>
-
-      <!-- right: link columns -->
       <div class="grid grid-cols-2 gap-x-12 gap-y-10 sm:grid-cols-3">
-
-        <div class="space-y-10">
-          <nav aria-label="Get started">
-            <h2 class="text-[15px] font-normal text-[#a0a0a0]">Get started</h2>
-            <ul class="mt-3 space-y-1.5 text-[15px] font-semibold text-white">
-              <li><a href="#download" class="hover:underline">Download</a></li>
-              <li><a href="#pricing" class="hover:underline">Pricing</a></li>
-              <li><a href="https://obsidian.md/enterprise" class="hover:underline">Enterprise</a></li>
-              <li><a href="https://obsidian.md/account" class="hover:underline">Account</a></li>
-            </ul>
-          </nav>
-          <nav aria-label="Obsidian">
-            <h2 class="text-[15px] font-normal text-[#a0a0a0]">Obsidian</h2>
-            <ul class="mt-3 space-y-1.5 text-[15px] font-semibold text-white">
-              <li><a href="#top" class="hover:underline">Overview</a></li>
-              <li><a href="#sync" class="hover:underline">Sync</a></li>
-              <li><a href="#publish" class="hover:underline">Publish</a></li>
-              <li><a href="#spark" class="hover:underline">Canvas</a></li>
-              <li><a href="https://obsidian.md/mobile" class="hover:underline">Mobile</a></li>
-              <li><a href="https://obsidian.md/clipper" class="hover:underline">Web Clipper</a></li>
-              <li><a href="https://obsidian.md/cli" class="hover:underline">CLI</a></li>
-            </ul>
-          </nav>
-        </div>
-
-        <div class="space-y-10">
-          <nav aria-label="Learn">
-            <h2 class="text-[15px] font-normal text-[#a0a0a0]">Learn</h2>
-            <ul class="mt-3 space-y-1.5 text-[15px] font-semibold text-white">
-              <li><a href="https://obsidian.md/help/" class="hover:underline">Help</a></li>
-              <li><a href="https://docs.obsidian.md/" class="hover:underline">Developers</a></li>
-              <li><a href="https://obsidian.md/changelog" class="hover:underline">Changelog</a></li>
-              <li><a href="https://obsidian.md/about" class="hover:underline">About</a></li>
-              <li><a href="https://obsidian.md/roadmap" class="hover:underline">Roadmap</a></li>
-              <li><a href="https://obsidian.md/blog" class="hover:underline">Blog</a></li>
-            </ul>
-          </nav>
-          <nav aria-label="Resources">
-            <h2 class="text-[15px] font-normal text-[#a0a0a0]">Resources</h2>
-            <ul class="mt-3 space-y-1.5 text-[15px] font-semibold text-white">
-              <li><a href="https://status.obsidian.md" class="hover:underline">System status</a></li>
-              <li><a href="https://obsidian.md/license" class="hover:underline">License overview</a></li>
-              <li><a href="https://obsidian.md/terms" class="hover:underline">Terms of service</a></li>
-              <li><a href="https://obsidian.md/privacy" class="hover:underline">Privacy policy</a></li>
-              <li><a href="https://obsidian.md/security" class="hover:underline">Security</a></li>
-            </ul>
-          </nav>
-        </div>
-
-        <div>
-          <nav aria-label="Community">
-            <h2 class="text-[15px] font-normal text-[#a0a0a0]">Community</h2>
-            <ul class="mt-3 space-y-1.5 text-[15px] font-semibold text-white">
-              <li><a href="#spark" class="hover:underline">Plugins</a></li>
-              <li><a href="https://community.obsidian.md/themes" class="hover:underline">Themes</a></li>
-              <li><a href="https://discord.gg/obsidianmd" class="hover:underline">Discord</a></li>
-              <li><a href="https://forum.obsidian.md" class="hover:underline">Forum</a></li>
-              <li><a href="https://obsidian.md/softwear" class="hover:underline">Merch store</a></li>
-              <li><a href="https://obsidian.md/brand" class="hover:underline">Brand guidelines</a></li>
-            </ul>
-          </nav>
-        </div>
+        <nav aria-label="Pages"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Pages</h2><ul class="mt-3 space-y-2"><li><a href="index.html"  class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">Home</a></li><li><a href="biodata.html"  class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">Biodata</a></li><li><a href="contact_us.html"  class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">Contact us</a></li><li><a href="posts.html"  class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">Posts</a></li><li><a href="freepage.html"  class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">Free page</a></li></ul></nav>
+        <nav aria-label="Campus"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Campus</h2><ul class="mt-3 space-y-2"><li><a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">FTI UNAI<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">UNAI Website<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
+        <nav aria-label="Obsidian"><h2 class="text-[15px] font-normal text-[#a0a0a0]">Obsidian</h2><ul class="mt-3 space-y-2"><li><a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">obsidian.md<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://obsidian.md/download" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">Download<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://obsidian.md/help/" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">Help<span class="sr-only"> (opens in a new tab)</span></a></li><li><a href="https://forum.obsidian.md" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-white hover:underline transition duration-200 ease-in-out ">Forum<span class="sr-only"> (opens in a new tab)</span></a></li></ul></nav>
       </div>
     </div>
   </footer>
@@ -509,33 +272,26 @@
     const menu = document.getElementById('mobile-menu');
     const openButton = document.getElementById('menu-open');
     const closeButton = document.getElementById('menu-close');
-
-    function setMenu(open){
+    function setMenu(open) {
       menu.classList.toggle('hidden', !open);
       openButton.setAttribute('aria-expanded', String(open));
       document.body.classList.toggle('overflow-hidden', open);
       (open ? closeButton : openButton).focus();
     }
-
     openButton.addEventListener('click', () => setMenu(true));
     closeButton.addEventListener('click', () => setMenu(false));
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && !menu.classList.contains('hidden')) setMenu(false);
-    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.classList.contains('hidden')) setMenu(false); });
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', e => { if (e.matches && !menu.classList.contains('hidden')) setMenu(false); });
 
+    // Sync section: hover, focus or click a feature to show its picture
     const syncTabs = document.querySelectorAll('[data-sync-tab]');
     const syncPanels = document.querySelectorAll('[data-sync-panel]');
-
     function showSync(i) {
       syncTabs.forEach((t, k) => t.setAttribute('aria-pressed', String(k === i)));
       syncPanels.forEach((p, k) => p.classList.toggle('hidden', k !== i));
     }
-
-    syncTabs.forEach((tab, i) => {
-      ['mouseenter', 'focus', 'click'].forEach(ev => tab.addEventListener(ev, () => showSync(i)));
-    })
+    syncTabs.forEach((tab, i) => ['mouseenter', 'focus', 'click'].forEach(ev => tab.addEventListener(ev, () => showSync(i))));
   </script>
-
 </body>
 </html>

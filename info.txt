@@ -1,0 +1,4 @@
+GitHub repository URL: https://github.com/2581010-Sidney/sidneystone.space
+live Vercel URL: https://sidneystone.space
+approved original homepage URL: https://obsidian.md/
+Your custom domain name: sidneystone.space 
